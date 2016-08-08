@@ -10,5 +10,5 @@
 |                        | 2. EL usuario selecciona la opción de _Artwork_ del menú principal de la aplicación. |
 |                        | 3. El usuario puede editar los campos del formulario de Artwork en la aplicación. |
 |                        | 4. El usuario guarda la obra de arte seleccionando el boton _Save_ en el formulario. |
-|Postcondición:| Se puede ver en el catálogo la nueva obra de arte|
+|Postcondición:| Se puede ver en el catálogo las modificaciones realizadas a la obra de arte|
 |Caminos de excepción: | |
