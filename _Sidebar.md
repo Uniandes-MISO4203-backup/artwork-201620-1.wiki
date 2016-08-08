@@ -1,4 +1,4 @@
 ## Inicio
-   * [Descripción global del proyecto](https://goo.gl/WBdYtN)
+   * [Descripción global del proyecto](Descripción global del proyecto)
    * [Modelo conceptual inicial](Modelo conceptual inicial)
    * [Casos de Uso](Casos de Uso)
