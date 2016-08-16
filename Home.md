@@ -2,7 +2,7 @@
 ## Grupo: 
 ## Integrantes
 
-|Nombre| login Uniandes |Rol |
+|Nombre| Login uniandes |Rol |
 |------|-----------|-------|
 |      |           |       |
 
