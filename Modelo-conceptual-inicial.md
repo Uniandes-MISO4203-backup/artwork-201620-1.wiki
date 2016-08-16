@@ -11,6 +11,6 @@
 |Client | Persona interesada en comprar obras de arte. |
 |Item   | Elemento de la lista de deseos de un cliente `wishlist`. Cada ítem hace referencia una obra de arte.|
 
-Issues:
-
+|Issues:                          |
+|---------------------------------|
 |Revisar qué representa `Product `|
