@@ -11,4 +11,4 @@
 |                        | 3. El usuario ingresa su login y password. |
 |                        | 4. El sistema valida la información. |
 |Postcondición:          | El usuario está autorizado en la aplicación. |
-|Caminos de excepción:   ||
+|Caminos de excepción:   | En el paso 4, si las credenciales no son válidas, el sistema vuelve al paso 2|
