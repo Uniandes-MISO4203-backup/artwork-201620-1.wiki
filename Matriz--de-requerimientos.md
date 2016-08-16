@@ -1,4 +1,4 @@
-# Matriz rastreo de requerimientos 
+# Matriz de requerimientos 
 
 |Req |Estado | Revisado por| Comentarios | Fecha|
 |---------|--------|------------|------|------|
