@@ -1,8 +1,6 @@
-# Grupo:
-
 # Proyecto: 
-
-# Integrantes
+## Grupo: 
+## Integrantes
 
 |Nombre| login Uniandes |Rol |
 |------|-----------|-------|
