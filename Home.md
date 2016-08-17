@@ -1,5 +1,5 @@
-# Proyecto: 
-## Grupo: 
+# Proyecto:  Artwork
+## Grupo: InnovArt
 ## Integrantes
 
 |Nombre| Login uniandes |Rol |
