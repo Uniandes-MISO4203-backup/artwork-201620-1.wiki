@@ -8,7 +8,7 @@
 |Precondición: | El usuario debe estar registrado en la aplicación |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación con el caso de uso R001. |
 |                        | 2. EL usuario selecciona la opción de _Artwork_ del menú principal de la aplicación. |
-|                        | 3. El usuario puede crear un viaje  llenando los campos del formulario de Artwork en la aplicación. |
-|                        | 4. El usuario guarda el viaje seleccionando el boton _Save_ en el formulario. |
+|                        | 3. El usuario puede crear una obra llenando los campos del formulario de Artwork en la aplicación. |
+|                        | 4. El usuario guarda la obra seleccionando el boton _Save_ en el formulario. |
 |Postcondición:| Se puede ver en el catálogo la nueva obra de arte|
 |Caminos de excepción: | |
