@@ -1,6 +1,6 @@
 1. Si el equipo no tiene un entendimiento suficiente sobre la arquitectura y las tecnologías del proyecto, entonces habrá retrasos, mala calidad en lo que se entrega y poca motivación del equipo.
 
-**Plan de acción:**
+    **Plan de acción:**
 
     + El equipo realizará un diagnostico de los conocimientos técnicos de cada uno de los integrantes para entender y anticipar los posibles problemas que se puedan tener en la ejecución del proyecto.
     + Durante la ejecución del proyecto, si se cuenta con un problema de tecnología y no se logra resolver después de cuatro horas, se debe acudir al equipo para su respectiva resolución.
