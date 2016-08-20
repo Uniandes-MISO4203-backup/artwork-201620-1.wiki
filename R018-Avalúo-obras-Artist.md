@@ -1,7 +1,7 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R018 |
-|Nombre caso de uso:| Avalúo de obras de artista |
+|Nombre caso de uso:| Avalúo de obras Artist |
 |Autor: | Sebastián Flórez |
 |Actor:| Artist, Client |
 |Resumen:| Se visualiza en los datos de un artista, la suma total del precio de sus obras de arte |
