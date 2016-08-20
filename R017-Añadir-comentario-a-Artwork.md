@@ -1,1 +1,14 @@
-R017 Añadir comentario a Artwork
+|  | |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R002 |
+|Nombre caso de uso:| Create an account |
+|Autor: | MISO 4203 |
+|Actor:| Artist, Client|
+|Resumen:| El actor crea una cuenta en la aplicación |
+|Precondición: | |
+|Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
+|                        | 2. El usuario selecciona la opción de _Create account_ el formulario de registro se despliega. |
+|                        | 3. El usuario digita su información seleccionando la opción de rol y da continuidad a la validación del registro. |
+|                        | 4. La cuenta ha sido creada en la aplicación. |
+|Postcondición:| Se puede acceder a la aplicación con el caso de uso R001 |
+|Caminos de excepción: |En el paso 4 puede haber varios tipos de error de validación: Cuenta ya existe, correo inválido, password no suficientemente seguro. En esos casos el sistema informa el error y regresa al paso 2.|
