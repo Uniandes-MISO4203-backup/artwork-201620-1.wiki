@@ -31,6 +31,7 @@ dependiendo de lo que los integrantes consideren más apropiado.
 * Hangout o Skype para reuniones virtuales
 * Comunicación continua por whatsapp y correo 
 * Realizamos commit lo más seguido posible. 
+* Teamwork para el seguimiento de las tareas. 
 * Cualquier acción que comprometa la estructura del repositorio
 debe ser validada por todo el grupo.
 
