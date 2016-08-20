@@ -52,7 +52,7 @@ se tome un plan de acción entre todo el grupo para ayudar a resolver el problem
 
 |Objetivo| Acción | Validación |
 |------|-----------|-----------|
-|   Lograr un entendimiento del enunciado del proyecto.   |     Leer documentación y aclarar dudas con el monitor y la profesora.      |     Se discute con los integrantes sobre el contenido del proyecto y se aclaran las dudas.      |   
+|   Lograr un entendimiento del enunciado del proyecto.   |     Leer documentación y aclarar dudas con el monitor y la profesora.      |     Se discute con los integrantes sobre el contenido del proyecto y se aclaran las dudas. El líder valida que todos los integrantes tengan claridad sobre el proyecto.      |   
 |   Luis Carlos Díaz Bautista   |     lc.diaz12@uniandes.edu.co      |     luis.diaz8609@gmail.com      |
 
 
