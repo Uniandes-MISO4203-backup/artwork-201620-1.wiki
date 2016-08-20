@@ -7,12 +7,12 @@
 
 2. Si el equipo no entiende los requerimientos, entonces se desarrollará una aplicación de mala calidad porque no va a satisfacer los requerimientos del cliente y todo el trabajo se perderá.
 
-**Plan de acción**
+    **Plan de acción**
 
-+ Cada integrante deberá manifestar por los medios de comunicación del grupo sus dudas relacionadas a los requerimientos del cliente. En caso de que el equipo no tenga claridad de algún requerimiento, se acude al monitor del curso y en ultima instancia a la profesora.
+    + Cada integrante deberá manifestar por los medios de comunicación del grupo sus dudas relacionadas a los requerimientos del cliente. En caso de que el equipo no tenga claridad de algún requerimiento, se acude al monitor del curso y en ultima instancia a la profesora.
 
 3. Si el equipo no trabaja de manera organizada y coordinada, entonces: el proyecto no cumplirá los requerimientos, tendrá retrasos importantes, mala calidad y el equipo no estará motivado.
 
-**Plan de acción**
+    **Plan de acción**
 
-+ Se realizará una reunión de seguimiento del proyecto los días Sábados. El equipo discutirá el estado, compromisos e impedimentos que el proyecto tenga y realizará las acciones necesarias para cumplir con los objetivos propuestos en la semana.
+    + Se realizará una reunión de seguimiento del proyecto los días Sábados. El equipo discutirá el estado, compromisos e impedimentos que el proyecto tenga y realizará las acciones necesarias para cumplir con los objetivos propuestos en la semana.
