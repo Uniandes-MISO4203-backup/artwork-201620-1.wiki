@@ -57,24 +57,6 @@ A continuación se detallan los objetivos del ciclo 1 para el grupo, con sus acc
 |   Lograr un entendimiento de la aplicación actual   |     Leer documentación y aclarar dudas con el monitor y la profesora.      |     Se discute con los integrantes sobre la aplicación y se aclaran las dudas. El líder valida que todos los integrantes tengan claridad sobre la aplicación.      |
 |   Lograr un entendimiento del trabajo faltante para completar lo actual con respecto a las expectativas del cliente   |     Leer documentación de las expectativas del cliente. Aclarar dudas con el monitor y la profesora. Realizar seguimiento a los nuevos requerimientos que van a cubrir las nuevas expectativas del cliente.     |     Se discute con los integrantes sobre el trabajo faltante y se aclaran las dudas. El líder valida que todos los integrantes tengan claridad sobre el trabajo faltante.      |
 |     Tener claridad sobre los riesgos del proyecto y haber discutido y definido planes de mitigación.     |     Se va a realizar una reunión para definir los riesgos y plantear una estrategia de mitigación entre todo el equipo.      | La estrategia será publicada en la wiki. El líder valida que todos los integrantes hayan participado en la definición de esta estrategia.
- 
+|     Organizar el grupo de tal forma que cada uno entienda la importancia de su participación y tenga claridad sobre los mecanismos de comunicación, las entregas, la calidad de lo que reporte, las herramientas que se van a utilizar, las fechas, la planeación de su trabajo, la integración con los demás, etc.     |     Se va realizar una reunión para definir cada uno de los compromisos.      | Los compromisos definidos serán publicados en la wiki. El líder valida que todos los integrantes hayan participado en la definición de los compromisos.
+ |     Organizar el grupo de tal forma que cada uno entienda la importancia de su participación y tenga claridad sobre los mecanismos de comunicación, las entregas, la calidad de lo que reporte, las herramientas que se van a utilizar, las fechas, la planeación de su trabajo, la integración con los demás, etc.     |     Se va realizar una reunión para definir cada uno de los compromisos.      | Los compromisos definidos serán publicados en la wiki. El líder valida que todos los integrantes hayan participado en la definición de los compromisos.
 
-2. Tener claridad sobre los riesgos del proyecto y haber discutido y definido planes de mitigación.
-
-3. Organizar el grupo de tal forma que cada uno entienda la importancia de su participación y tenga claridad sobre los mecanismos de comunicación, las entregas, la calidad de lo que reporte, las herramientas que se van a utilizar, las fechas, la planeación de su trabajo, la integración con los demás, etc.
-
-Objetivos individuales para el Ciclo 1
-Se espera que al final, cada miembro de un equipo:
-
-Sea parte de un equipo de trabajo y haya participado en la definición y haya aceptado las reglas de funcionamiento del grupo. 
-Haya participado en el análisis del estado actual de la aplicación y en la construcción de:
-Dashboard de Sonar y análisis de los resultados de las métricas
-Entendimiento de la Arquitectura de la aplicación
-Entendimiento de las Tecnologías utilizadas
-Proceso de integración continua utilizando github, travis y sonar
-Caracterización y priorización de los requerimientos
-Implementación de al menos un requerimiento de los propuestos.
-Haya participado con el equipo en la construcción de una estrategia para el proyecto, esto es:
-Alcance de cada ciclo basado en una estimación inicial y en el estado actual del proyecto
-Identificación de riesgos y planes de mitigación
-Roles y responsabilidades
