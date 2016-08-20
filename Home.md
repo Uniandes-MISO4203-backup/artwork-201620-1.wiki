@@ -47,7 +47,7 @@ integrantes del grupo.
 * En caso de que tenga algún problema durante la ejecución de la tarea debe avisar lo más pronto posible para que 
 se tome un plan de acción entre todo el grupo para ayudar a resolver el problema.
 
-***Objetivos***
+# Objetivos
 *Objetivos del Grupo para el Ciclo 1
 Lograr un entendimiento de:
 El enunciado del proyecto
