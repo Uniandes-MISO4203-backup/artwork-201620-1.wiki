@@ -17,8 +17,8 @@
 |R013 Add items to wishList|Implementado |  | |
 |R014 Delete items to wishList|Implementado |  | |
 |R015 Get wishList|Implementado |  | |
-|R016 Añadir dimensiones y descripción Artwork|
-|R017 Añadir comentario a Artwork|
-|R018 Avalúo obras Artist|
-|R019 Filtro de artista en Category|
-|R020 Calificación a Artwork|
+|R016 Añadir dimensiones y descripción Artwork|Pendiente|  | |
+|R017 Añadir comentario a Artwork|Pendiente|  | |
+|R018 Avalúo obras Artist|Pendiente|  | |
+|R019 Filtro de artista en Category|Pendiente|  | |
+|R020 Calificación a Artwork|Pendiente|  | |
