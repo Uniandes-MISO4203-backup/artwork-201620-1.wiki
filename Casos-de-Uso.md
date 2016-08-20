@@ -15,3 +15,8 @@
 * [R013 Add items to wishList](R013 Add items to wishList)
 * [R014 Delete items to wishList](R014 Delete items to wishList)
 * [R015 Get wishList](R015 Get wishList)
+* [R015 Get wishList](R016 Añadir dimensiones (largo x ancho) y descripción al Artwork)
+* [R015 Get wishList](R017 Añadir comentario a obra de arte por parte de un cliente)
+* [R015 Get wishList](R018 Avalúo del precio total de las obras de un artista)
+* [R015 Get wishList](R019 Añadir filtro de búsqueda por nombre de artista para las obras de arte sobre la categoría)
+* [R015 Get wishList](R020 Añadir calificación a obra de arte por parte de un cliente)
