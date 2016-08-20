@@ -38,6 +38,7 @@ debe ser validada por todo el grupo.
 * Cada integrante ejecuta la tarea asignada esforzandose porque la calidad del trabajo entregado sea la mejor.
 * Se va a asignar a una persona semanalmente para que haga revisión de calidad del trabajo realizado de los demás 
 integrantes del grupo.
+* La codificación se realiza o se ajusta con los estándares de codificación que garantizan su calidad. Para garantizar esto el código realizado siempre debe pasar el test de calidad de sonar.
 
 **Entregas a tiempo:**
 * Cada integrante se compromete a cumplir con el trabajo asignado en el tiempo que se haya acordado con los demás 
