@@ -12,6 +12,6 @@
 |                        | 3. El usuario selecciona la opción añadir calificación. |
 |                        | 4. El usuario selecciona la califación (de 1 a 5). |
 |                        | 5. El usuario da click en aceptar. |
-|Postcondición:|  la calificación aparece en la parte inferior de la pantalla donde se visualiza la obra de arte en una pestaña etiquetada “Calificaciones” donde aparece la lista de las calificaciones junto al nombre del usuario que dió la calificación. |
+|Postcondición:|  La calificación aparece en la parte inferior de la pantalla donde se visualiza la obra de arte en una pestaña etiquetada “Calificaciones” donde aparece la lista de las calificaciones junto al nombre del usuario que dió la calificación. |
 |Caminos de excepción: |En el paso 3 el usuario puede cancelar la inserción. En el paso 4 puede haber varios tipos de error de validación: el usuario debe seleccionar una calificación.|
 
