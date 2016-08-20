@@ -15,4 +15,32 @@
 1. No llegar tarde a clase
 2. Asistir alas reuniones pactadas
 3. Estar pendiente de las comunicaciones del grupo y participar.
-4. 
+
+Compromisos
+
+Reuniones
+* Nos comprometemos a reunirnos virtualmente los días sábados por la mañana para realizar
+seguimiento al proyecto y coordinar las tareas pendientes. También a realizar reuniones virtuales
+en caso de que se necesite los días Lunes, Miércoles y Viernes después de las 6 de la tarde, o cualquier
+momento del fin de semana que hayamos definido.
+* En caso de que algún integrante tenga algún problema para asistir a una reunión debe avisar al grupo para
+que entre todos definamos si se aplaza la reunión o si se realiza sin que el integrante este presente
+dependiendo de lo que los integrantes consideren más apropiado.
+
+
+Herramientas:
+Para reuniones virtuales Hangout o Skype
+Comunicación continua por whatsapp y correo 
+Los integrantes realizamos commit continuamente. Cualquier acción que comprometa la estructura del repositorio
+debe ser validada por todo el grupo.
+
+Calidad de trabajo 
+Cada integrante ejecuta la tarea asignada esforzandose porque la calidad del trabajo entregado sea la mejor.
+Se va a asignar a una persona semanalmente para que haga revisión de calidad del trabajo realizado de los demás 
+integrantes del grupo.
+
+Entregas a tiempo:
+Cada integrante se compromete a cumplir con el trabajo asignado en el tiempo que se haya acordado con los demás 
+integrantes del grupo.
+En caso de que tenga algún problema durante la ejecución de la tarea debe avisar lo más pronto posible para que 
+se tome un plan de acción entre todo el grupo para ayudar a resolver el problema.
