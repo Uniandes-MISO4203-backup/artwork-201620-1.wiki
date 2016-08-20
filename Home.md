@@ -46,3 +46,27 @@ integrantes del grupo.
 integrantes del grupo.
 * En caso de que tenga algún problema durante la ejecución de la tarea debe avisar lo más pronto posible para que 
 se tome un plan de acción entre todo el grupo para ayudar a resolver el problema.
+
+***Objetivos***
+*Objetivos del Grupo para el Ciclo 1
+Lograr un entendimiento de:
+El enunciado del proyecto
+La aplicación actual
+El trabajo faltante para completar lo actual con respecto a las expectativas del cliente. 
+Tener claridad sobre los riesgos del proyecto y haber discutido y definido planes de mitigación.
+Organizar el grupo de tal forma que cada uno entienda la importancia de su participación y tenga claridad sobre los mecanismos de comunicación, las entregas, la calidad de lo que reporte, las herramientas que se van a utilizar, las fechas, la planeación de su trabajo, la integración con los demás, etc.
+Objetivos individuales para el Ciclo 1
+Se espera que al final, cada miembro de un equipo:
+
+Sea parte de un equipo de trabajo y haya participado en la definición y haya aceptado las reglas de funcionamiento del grupo. 
+Haya participado en el análisis del estado actual de la aplicación y en la construcción de:
+Dashboard de Sonar y análisis de los resultados de las métricas
+Entendimiento de la Arquitectura de la aplicación
+Entendimiento de las Tecnologías utilizadas
+Proceso de integración continua utilizando github, travis y sonar
+Caracterización y priorización de los requerimientos
+Implementación de al menos un requerimiento de los propuestos.
+Haya participado con el equipo en la construcción de una estrategia para el proyecto, esto es:
+Alcance de cada ciclo basado en una estimación inicial y en el estado actual del proyecto
+Identificación de riesgos y planes de mitigación
+Roles y responsabilidades
