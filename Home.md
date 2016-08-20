@@ -47,8 +47,15 @@ integrantes del grupo.
 * En caso de que tenga algún problema durante la ejecución de la tarea debe avisar lo más pronto posible para que 
 se tome un plan de acción entre todo el grupo para ayudar a resolver el problema.
 
-# Objetivos
+# Objetivos y validación
 **Objetivos del Grupo para el Ciclo 1**
+
+|Objetivo| Acción | Validación |
+|------|-----------|-----------|
+|   Lograr un entendimiento del enunciado del proyecto.   |     Leer documentación y aclarar dudas con el monitor y la profesora.      |     Se discute con los integrantes sobre el contenido del proyecto y se aclaran las dudas.      |   
+|   Luis Carlos Díaz Bautista   |     lc.diaz12@uniandes.edu.co      |     luis.diaz8609@gmail.com      |
+
+
 1. Lograr un entendimiento de:
 *El enunciado del proyecto
 *La aplicación actual
