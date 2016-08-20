@@ -2,13 +2,13 @@
 ## Grupo: InnovArt
 ## Integrantes
 
-|Nombre| Login uniandes |Rol |
-|------|-----------|-------|
-|   Juan Manuel Soto Valencia   |     jm.soto569@uniandes.edu.co      |       |
-|   Luis Carlos Díaz Bautista   |     lc.diaz12@uniandes.edu.co      |       |
-|   Elkin Darío Muñoz Duarte   |     ed.munoz@uniandes.edu.co      |   Líder    |
-|   Alejandro Quintero Quintero   |     a.quintero10@uniandes.edu.co      |       |
-|   Sebastian Florez   |     s.florez10@uniandes.edu.co      |       |
+|Nombre| Login uniandes | Correo gmail | Rol |
+|------|-----------|-----------|-------|
+|   Juan Manuel Soto Valencia   |     jm.soto569@uniandes.edu.co      |     mansoto8@gmail.com      |       |
+|   Luis Carlos Díaz Bautista   |     lc.diaz12@uniandes.edu.co      |     luis.diaz8609@gmail.com      |       |
+|   Elkin Darío Muñoz Duarte   |     ed.munoz@uniandes.edu.co      |     elkin.dmd@gmail.com      |   Líder    |
+|   Alejandro Quintero Quintero   |     a.quintero10@uniandes.edu.co      |     alejandr0quinter0@yahoo.com      |       |
+|   Sebastian Florez   |     s.florez10@uniandes.edu.co      |     sfrsebastian@gmail.com      |       |
 
 # Reglas de Funcionamiento del Grupo
 
