@@ -48,13 +48,14 @@ integrantes del grupo.
 se tome un plan de acción entre todo el grupo para ayudar a resolver el problema.
 
 # Objetivos y validación
-**Objetivos del Grupo para el Ciclo 1**
+
+A continuación se detallan los objetivos del ciclo 1 para el grupo, con sus acciones generales y el proceso para validar su cumplimiento.
 
 |Objetivo| Acción | Validación |
 |------|-----------|-----------|
-|   Lograr un entendimiento del enunciado del proyecto.   |     Leer documentación y aclarar dudas con el monitor y la profesora.      |     Se discute con los integrantes sobre el contenido del proyecto y se aclaran las dudas. El líder valida que todos los integrantes tengan claridad sobre el proyecto.      |   
-|   Lograr un entendimiento de la aplicación actual   |     Leer documentación y aclarar dudas con el monitor y la profesora.      |     Se discute con los integrantes sobre el contenido del proyecto y se aclaran las dudas. El líder valida que todos los integrantes tengan claridad sobre el proyecto.      |
-|   Lograr un entendimiento del trabajo faltante para completar lo actual con respecto a las expectativas del cliente   |     Leer documentación y aclarar dudas con el monitor y la profesora.      |     Se discute con los integrantes sobre el contenido del proyecto y se aclaran las dudas. El líder valida que todos los integrantes tengan claridad sobre el proyecto.      |
+|   Lograr un entendimiento del enunciado del proyecto.   |     * Leer documentación y aclarar dudas con el monitor y la profesora.      |     Se discute con los integrantes sobre el contenido del proyecto y se aclaran las dudas. El líder valida que todos los integrantes tengan claridad sobre el proyecto.      |   
+|   Lograr un entendimiento de la aplicación actual   |     Leer documentación y aclarar dudas con el monitor y la profesora.      |     Se discute con los integrantes sobre el contenido del proyecto y se aclaran las dudas. El líder valida que todos los integrantes tengan claridad sobre la aplicación.      |
+|   Lograr un entendimiento del trabajo faltante para completar lo actual con respecto a las expectativas del cliente   |     Leer documentación aclarar dudas con el monitor y la profesora.      |     Se discute con los integrantes sobre el contenido del proyecto y se aclaran las dudas. El líder valida que todos los integrantes tengan claridad sobre el trabajo faltante.      |
 
 
 1. Lograr un entendimiento de:
