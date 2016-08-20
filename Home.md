@@ -80,3 +80,7 @@ Haya participado con el equipo en la construcción de una estrategia para el pro
 Alcance de cada ciclo basado en una estimación inicial y en el estado actual del proyecto
 Identificación de riesgos y planes de mitigación
 Roles y responsabilidades
+
+1. dfafda
+*fdafdd
+*dasfdaf
