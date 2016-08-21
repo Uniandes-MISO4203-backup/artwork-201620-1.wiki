@@ -22,7 +22,7 @@ El proceso de diseño del API REST consistió en:
 
 ![Rest API](https://lh5.googleusercontent.com/72RmvbY-IaCN11vxCaXgwew4S1hHEnloOo-8unDzdZ3U9C-jcBVyotfAb1H9kDCfSCwrpTCM9nBQKTw=w1299-h595)
 
-Para la documentación del API del Artwork ver el (Read.me)[https://github.com/Uniandes-MISO4203/artwork-201620-1/blob/master/README.md]
+Para la documentación del API del Artwork ver el [Read.me](https://github.com/Uniandes-MISO4203/artwork-201620-1/blob/master/README.md)
 
 **Vista general del servicio**
 
