@@ -7,4 +7,8 @@
 
 ### Estrategia del proyecto
    * [Riesgos](Riesgos)
-   * [Arquitectura del Proyecto](Arquitectura del Proyecto)
+
+### Arquitectura del Proyecto
+   * [Introducción](Arquitectura del Proyecto)
+   * [Frontend](Arquitectura del Proyecto Frontend)
+   * [Backend](Arquitectura del Proyecto Backend)
