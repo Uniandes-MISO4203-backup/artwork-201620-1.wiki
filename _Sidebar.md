@@ -7,3 +7,4 @@
 
 ### Estrategia del proyecto
    * [Riesgos](Riesgos)
+   * [Arquitectura del Proyecto](Arquitectura del Proyecto)
