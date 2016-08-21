@@ -100,7 +100,7 @@ Son métodos java que están ligados a solicitudes HTTP. La asociación se hace 
 
 `public List<ArtistDetailDTO> getArtists() {`
 
-    `// Devuelve un listado de artistas`
+    // Devuelve un listado de artistas
 
 `}`
 
@@ -109,7 +109,7 @@ Son métodos java que están ligados a solicitudes HTTP. La asociación se hace 
 
 `public ArtistDetailDTO createArtist(ArtistDetailDTO dto) {`
 
-    `// Crea un Artist en base de datos`
+    // Crea un Artist en base de datos
 
 `}`
 
@@ -124,7 +124,7 @@ Son anotaciones que indican la representación de los recursos manipulados en lo
 
 `public class ArtistResource {`
 
-    `...`
+    ...
 
 `}`
 
@@ -178,52 +178,52 @@ Bean de sesión del ejemplo: ArtistLogic
 `public class ArtistLogic implements IArtistLogic {`
 
 
-     `/**`
+     /**
 
-     `* Obtiene la lista de los registros de Artist.`
+     * Obtiene la lista de los registros de Artist.
 
-     `*`
+     *
 
-     `* @return Colección de objetos de ArtistEntity.`
+     * @return Colección de objetos de ArtistEntity.
 
-     `* @generated`
+     * @generated
 
-     `*/`
+     */
 
-    `@Override`
+    @Override
 
-    `public List<ArtistEntity> getArtists() {`
+    public List<ArtistEntity> getArtists() {
 
-        `return persistence.findAll();`
+        return persistence.findAll();
 
-    `}`
+    }
 
 
-   `/**`
+   /**
 
-     `* Se encarga de crear un Artist en la base de datos.`
+     * Se encarga de crear un Artist en la base de datos.
 
-     `*`
+     *
 
-     `* @param entity Objeto de ArtistEntity con los datos nuevos`
+     * @param entity Objeto de ArtistEntity con los datos nuevos
 
-     `* @return Objeto de ArtistEntity con los datos nuevos y su ID.`
+     * @return Objeto de ArtistEntity con los datos nuevos y su ID.
 
-     `* @generated`
+     * @generated
 
-     `*/`
+     */
 
-    `@Override`
+    @Override
 
-    `public ArtistEntity createArtist(ArtistEntity entity) {`
+    public ArtistEntity createArtist(ArtistEntity entity) {
 
-        `persistence.create(entity);`
+        persistence.create(entity);
 
-        `return entity;`
+        return entity;
 
-    `}`
+    }
 
-  `...`
+  ...
 
 `}`
 
@@ -247,40 +247,40 @@ El servicio restful le delega a la capa de EJBs la implementación del servicio 
    `public class ArtistResource {`
 
 
-       `@Context `
+       @Context 
 
-       `private HttpServletResponse response;`
-
-
-       `@Inject`
-
-       `private IArtistLogic artistLogic;`
+       private HttpServletResponse response;
 
 
-       `/**`
+       @Inject
 
-       `* Se encarga de crear un Artist en la base de datos`
+       private IArtistLogic artistLogic;
 
-       `*`
 
-       `* @param dto Objeto de ArtistDetailDTO con los datos nuevos`
+       /**
 
-       `* @return Objeto de ArtistDetailDTOcon los datos nuevos y su ID`
+       * Se encarga de crear un Artist en la base de datos
 
-       `* @generated`
+       *
 
-       `*/`
+       * @param dto Objeto de ArtistDetailDTO con los datos nuevos
 
-      `@POST`
+       * @return Objeto de ArtistDetailDTOcon los datos nuevos y su ID
 
-      `@StatusCreated`
+       * @generated
 
-      `public ArtistDetailDTO createArtist(ArtistDetailDTO dto) {`
+       */
 
-          `return new ArtistDetailDTO(artistLogic.createArtist(dto.toEntity()));`
+      @POST
 
-      `}`
+      @StatusCreated
 
-       `...`
+      public ArtistDetailDTO createArtist(ArtistDetailDTO dto) {
+
+          return new ArtistDetailDTO(artistLogic.createArtist(dto.toEntity()));
+
+      }
+
+       ...
 
 `}`
