@@ -28,13 +28,13 @@ Para la documentación del API del Artwork ver el [Read.me](https://github.com/U
 
 Cuando se realiza una petición al API REST, los datos enviados pasan por diferentes formatos de representación con el fin facilitar la operación con los mismos. Los formatos por los que pasa son:
 
-JSON: Representación de los datos usado en JavaScript
+* JSON: Representación de los datos usado en JavaScript
 
-DTO: Data Transfer Object. Son POJOs que permiten su serialización y deserialización con JAX-B
+* DTO: Data Transfer Object. Son POJOs que permiten su serialización y deserialización con JAX-B
 
-Entity: POJOs anotado con @Entity.
+* Entity: POJOs anotado con @Entity.
 
-![Representacion API](https://lh5.googleusercontent.com/sAJlAbV8rHzPWmNhC4E4PACYYJbLJfTTyapTF0imCY6sbCKbEO59E95VYl8Vwj8Qn7qtgCDw3KJDvEw=w1299-h595)
+![Representacion API](https://lh3.googleusercontent.com/cM1P3wDT0OKLjJWvQJ9KcKepoS5_OHoGBHzVvMKsQschu72j1aZzRECpJtHJksCn0FQC7IIKIQIzemU=w1299-h595)
 
 **JSON**
 
