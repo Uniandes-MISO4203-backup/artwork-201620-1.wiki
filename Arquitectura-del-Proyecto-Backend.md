@@ -127,3 +127,94 @@ Son anotaciones que indican la representación de los recursos manipulados en lo
     `...`
 
 `}`
+
+# **Enterprise Java Beans**
+
+Un EJB de sesión es una clase Java anotada adecuadamente para indicar que tipo de EJB de sesión es. Normalmente este clase implementa una interface de negocio. Esta interface de negocio puede ser utilizada en otro bean para definir una dependencia entre dos beans.
+
+Interface del ejemplo: IArtistLogic
+
+`package co.edu.uniandes.csw.artwork.api;`
+
+`import co.edu.uniandes.csw.artwork.entities.ArtistEntity;`
+`import java.util.List;`
+
+`public interface IArtistLogic {`
+    `public int countArtists();`
+    `public List<ArtistEntity> getArtists();`
+    `public List<ArtistEntity> getArtists(Integer page, Integer maxRecords);`
+    `public ArtistEntity getArtist(Long id);`
+    `public ArtistEntity createArtist(ArtistEntity entity); `
+    `public ArtistEntity updateArtist(ArtistEntity entity);`
+    `public void deleteArtist(Long id);`
+`}`
+
+La clase que implementa la interface IArtistLogic es el bean de sesión. En nuestro ejemplo es un bean de sesión sin estado:
+
+Bean de sesión del ejemplo: ArtistLogic
+
+`/**`
+`* Clase EJB para el desarrollo de la lógica del negocio y conexión de los`
+`* servicios con la capa de datos`
+`*/`
+`@Stateless`
+`public class ArtistLogic implements IArtistLogic {`
+
+     `/**`
+     `* Obtiene la lista de los registros de Artist.`
+     `*`
+     `* @return Colección de objetos de ArtistEntity.`
+     `* @generated`
+     `*/`
+    `@Override`
+    `public List<ArtistEntity> getArtists() {`
+        `return persistence.findAll();`
+    `}`
+
+   `/**`
+     `* Se encarga de crear un Artist en la base de datos.`
+     `*`
+     `* @param entity Objeto de ArtistEntity con los datos nuevos`
+     `* @return Objeto de ArtistEntity con los datos nuevos y su ID.`
+     `* @generated`
+     `*/`
+    `@Override`
+    `public ArtistEntity createArtist(ArtistEntity entity) {`
+        `persistence.create(entity);`
+        `return entity;`
+    `}`
+  `...`
+`}`
+
+**Inyección de Dependencias**
+
+El servicio restful le delega a la capa de EJBs la implementación del servicio de negocio, para esto hace una inyección de la dependencia utilizando una variable del tipo de la interface a referenciar usando la anotación @Inject. En ejecución esta variable será instanciada por el servidor de aplicaciones, con un objeto de la clase con la logica quien implementa la interface. Por ejemplo:
+
+`   /**`
+   `* Clase que contiene lo relacionado con el servicio REST`
+   `*/`
+   `@Path("/artists")`
+   `@Consumes(MediaType.APPLICATION_JSON)`
+   `@Produces(MediaType.APPLICATION_JSON)`
+   `public class ArtistResource {`
+
+       `@Context `
+       `private HttpServletResponse response;`
+
+       `@Inject`
+       `private IArtistLogic artistLogic;`
+
+       `/**`
+       `* Se encarga de crear un Artist en la base de datos`
+       `*`
+       `* @param dto Objeto de ArtistDetailDTO con los datos nuevos`
+       `* @return Objeto de ArtistDetailDTOcon los datos nuevos y su ID`
+       `* @generated`
+       `*/`
+      `@POST`
+      `@StatusCreated`
+      `public ArtistDetailDTO createArtist(ArtistDetailDTO dto) {`
+          `return new ArtistDetailDTO(artistLogic.createArtist(dto.toEntity()));`
+      `}`
+       `...`
+`}`
