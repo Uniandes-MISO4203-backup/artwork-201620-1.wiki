@@ -285,7 +285,7 @@ El servicio restful le delega a la capa de EJBs la implementación del servicio 
 
 `}`
 
-**# Persistencia con JPA**
+# **Persistencia con JPA**
 
 JPA es un API de persistencia desarrollada para la plataforma Java EE. JPA se basa en el patrón ORM para no perder las ventajas de la programación orientada a objetos, al interactuar con bases de datos relacionales.
 Existen muchas implementaciones de JPA, entre las cuales están EclipseLink, TopLink, Hibernate, Amber, etc. En esta aplicación se usa EclipseLink.
@@ -307,9 +307,13 @@ El esquema de base de datos es generado en tiempo de ejecución usando Derby.
 Para configurar el uso de EclipseLink en el proyecto JavaEE, es necesario incluir las dependencias en el POM del proyecto. Esto se realiza añadiendo lo siguiente al archivo pom.xml:
 
 `<dependency>`
+
     `<groupId>org.eclipse.persistence</groupId>`
+
     `<artifactId>eclipselink</artifactId>`
+
     `<version>2.6.2</version>`
+
 `</dependency>`
 
 Adicionalmente, es necesario configurar el acceso a la fuente de datos a la cual se va a acceder. Para esto se crea un archivo llamado persistence.xml en la ruta src/main/resources/META-INF. Este archivo indica a qué base de datos se va a conectar la aplicación y define los comportamientos sobre dicha base de datos.
@@ -318,18 +322,41 @@ Adicionalmente, es necesario configurar el acceso a la fuente de datos a la cual
 
 Para la conexión a la base de datos durante el despliegue, se usará una conexión a un JDBC Resource. Estos Data Source son recursos de GlassFish que permiten mantener activo un pool de conexiones a una fuente de datos. De esta manera, cuando la aplicación necesita acceder a ella, el contenedor GlassFish le provee una de las conexiones ya creadas, mejorando el rendimiento de la aplicación.
 
-<?xml version="1.0" encoding="UTF-8"?>
-<persistence version="2.0" xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd">
-  <persistence-unit name="MarketPlacePU" transaction-type="JTA">
-    <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
-    <jta-data-source>java:app/jdbc/MarketPlace</jta-data-source>
-    <properties>
-      <property name="eclipselink.logging.level" value="FINE"/>
-      <property name="eclipselink.ddl-generation" value="create-or-extend-tables"/>
-      <property name="eclipselink.cache.type.default" value="NONE" />
-    </properties>
-  </persistence-unit>
-</persistence>
+`<?xml version="1.0" encoding="UTF-8"?>`
+
+`<persistence version="2.0" xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd">`
+
+  `<persistence-unit name="ArtworkPU" transaction-type="JTA">`
+
+    `<provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>`
+
+    `<jta-data-source>java:app/jdbc/Artwork</jta-data-source>`
+
+    `<class>co.edu.uniandes.csw.artwork.entities.ClientEntity</class>`
+
+    `<class>co.edu.uniandes.csw.artwork.entities.ItemEntity</class>`
+
+    `<class>co.edu.uniandes.csw.artwork.entities.ArtworkEntity</class>`
+
+    `<class>co.edu.uniandes.csw.artwork.entities.ArtistEntity</class>`
+
+    `<class>co.edu.uniandes.csw.artwork.entities.ProductEntity</class>`
+
+    `<class>co.edu.uniandes.csw.artwork.entities.CategoryEntity</class>`
+
+    `<properties>`
+
+      `<property name="eclipselink.logging.level" value="FINE"/>`
+
+      `<property name="eclipselink.ddl-generation" value="create-or-extend-tables"/>`
+
+      `<property name="eclipselink.cache.type.default" value="NONE" />`
+
+    `</properties>`
+
+  `</persistence-unit>`
+
+`</persistence>`
 
 En el archivo persistence.xml encontramos la siguiente información:
 
