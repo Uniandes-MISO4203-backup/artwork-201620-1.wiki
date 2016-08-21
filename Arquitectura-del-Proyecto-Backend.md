@@ -27,18 +27,25 @@ Para la documentación del API del Artwork ver el [Read.me](https://github.com/U
 **Vista general del servicio**
 
 Cuando se realiza una petición al API REST, los datos enviados pasan por diferentes formatos de representación con el fin facilitar la operación con los mismos. Los formatos por los que pasa son:
+
 JSON: Representación de los datos usado en JavaScript
+
 DTO: Data Transfer Object. Son POJOs que permiten su serialización y deserialización con JAX-B
+
 Entity: POJOs anotado con @Entity.
-![Api Representation](https://lh5.googleusercontent.com/sAJlAbV8rHzPWmNhC4E4PACYYJbLJfTTyapTF0imCY6sbCKbEO59E95VYl8Vwj8Qn7qtgCDw3KJDvEw=w1299-h595)
+
+![Representacion API](https://lh5.googleusercontent.com/sAJlAbV8rHzPWmNhC4E4PACYYJbLJfTTyapTF0imCY6sbCKbEO59E95VYl8Vwj8Qn7qtgCDw3KJDvEw=w1299-h595)
 
 **JSON**
 
 JSON es la notación usada en JavaScript para representar objetos. Consiste en encerrar entre llaves el objeto, donde cada atributo puede definirse como llave/valor.
 
 `{`
+
   `id: 1,`
+
   `name: 'Pablo Picasso'`
+
 `}`
 
 Inicialmente, el frontend envía los datos en este formato (convertiro a String) al backend. Dado que JSON ya es un estandar para, la mayoría de implementaciones en backend lo soportan.
@@ -67,36 +74,56 @@ Un recurso raíz es un punto de entrada a los recursos del API. Para crearlos co
 
 `package co.edu.uniandes.csw.artwork.resources;`
 
+
 `...`
+
 `import javax.ws.rs.Path;`
+
 `...`
+
 
 `@Path("/artists")`
+
 `...`
+
 `public class ArtistResource {`
 
+
 `}`
+
 
 **Métodos sobre los Recursos**
 
 Son métodos java que están ligados a solicitudes HTTP. La asociación se hace a través de las anotaciones @GET, @PUT, …
 
 `@GET`
+
 `public List<ArtistDetailDTO> getArtists() {`
+
     `// Devuelve un listado de artistas`
+
 `}`
 
+
 `@POST`
+
 `public ArtistDetailDTO createArtist(ArtistDetailDTO dto) {`
+
     `// Crea un Artist en base de datos`
+
 `}`
+
 
 **@Consumes y @Produces**
 
 Son anotaciones que indican la representación de los recursos manipulados en los llamados. En nuestro ejemplo, esta representación es en formato JSON.
 
 `@Consumes(MediaType.APPLICATION_JSON)`
+
 `@Produces(MediaType.APPLICATION_JSON)`
+
 `public class ArtistResource {`
+
     `...`
+
 `}`
