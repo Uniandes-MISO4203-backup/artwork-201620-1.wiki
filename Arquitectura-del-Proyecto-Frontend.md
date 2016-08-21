@@ -1,1 +1,1 @@
-Arquitectura del Proyecto Frontend
+Arquitectura del Proyecto [algo](https://csw-uniandes.gitbooks.io/mp-architecture/content/chapters/angular-concepts.md)
