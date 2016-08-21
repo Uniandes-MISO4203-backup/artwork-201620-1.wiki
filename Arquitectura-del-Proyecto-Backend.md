@@ -8,8 +8,8 @@ El proceso de diseño del API REST consistió en:
 1. Identificar las entidades conceptuales que se quieren exhibir como servicios
 2. Crear una URL para cada recurso (en plural).
 3. Categorizar los recursos de acuerdo con:
-  * El cliente recibirá una representación del recurso (HTTP GET). Todos los recursos que se accedan vía HTTP GET no deben tener efecto de borde (solo trae una representación del recurso)
-  * El cliente modificará o creará el recurso (HTTP POST, PUT, y/o DELETE).
+ * El cliente recibirá una representación del recurso (HTTP GET). Todos los recursos que se accedan vía HTTP GET no deben tener efecto de borde (solo trae una representación del recurso)
+ * El cliente modificará o creará el recurso (HTTP POST, PUT, y/o DELETE).
 4. Sobre una colección se puede traer todos los elementos de la colección, traer un elemento particular, agregar un elemento particular, Borrar un elemento.
 5. Los elementos en las colecciones deben tener una representación en JSON. 
 
