@@ -326,7 +326,7 @@ Para la conexión a la base de datos durante el despliegue, se usará una conexi
 
 `<persistence version="2.0" xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd">`
 
-  <persistence-unit name="ArtworkPU" transaction-type="JTA">
+  `<persistence-unit name="ArtworkPU" transaction-type="JTA">`
 
     <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
 
@@ -354,7 +354,7 @@ Para la conexión a la base de datos durante el despliegue, se usará una conexi
 
     </properties>
 
-  </persistence-unit>
+  `</persistence-unit>`
 
 `</persistence>`
 
