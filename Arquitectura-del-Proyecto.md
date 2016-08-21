@@ -21,6 +21,7 @@ Hay varias librerías utilizadas para el desarrollo de estos marketplace. La sig
 * Mapear las excepciones WebApplicationException para incluir su mensaje en el cuerpo de la respuesta.
 * Proveer un Adapter de JAX-B para serializar y deserializar fechas.
 * Proveer un API para obtener el cliente de StormPath usado.
+
 **Componente de manejo de CRUD**: Está conformado por dos partes: una en el frontend (ngCrud) y otra en el backend. Este componente se encarga de:
 * Definir los atributos que deben tener todas las entidades de JPA.
 * Proveer una clase abstracta con todas las operaciones CRUD para la persistencia. Se puede heredar de esta clase para hacer uso de estas funciones.
@@ -38,6 +39,7 @@ Vista de desarrollo
 **Proyecto Logic**: El proyecto logic contiene los EJBs y la persistencia de la aplicación.
 El proceso de construcción y despliegue:
 1. **Construcción del BackEnd**: Para construir los proyectos del backend basta con ejecutar clean and build en el proyecto Maven. Dado que este tiene asociados los proyectos api y logic, estos también serán construidos.
+
 2. **Despliegue del FrontEnd**: Inicialmente se debe instalar las dependencias usando el comando bower install. Después de esto, se da click derecho sobre el proyecto api y luego click en "Run" para el despliegue del proyecto.
 
 **Vista de despliegue**
