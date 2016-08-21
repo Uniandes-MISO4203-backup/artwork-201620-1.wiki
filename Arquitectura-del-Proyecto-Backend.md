@@ -13,7 +13,7 @@ El proceso de diseño del API REST consistió en:
 4. Sobre una colección se puede traer todos los elementos de la colección, traer un elemento particular, agregar un elemento particular, Borrar un elemento.
 5. Los elementos en las colecciones deben tener una representación en JSON. 
 
-![Rest API](https://drive.google.com/file/d/0B2ryeBabRUz-S2MxX0pVQmQ1Tm8/view?usp=sharing)
+![Rest API](https://lh5.googleusercontent.com/72RmvbY-IaCN11vxCaXgwew4S1hHEnloOo-8unDzdZ3U9C-jcBVyotfAb1H9kDCfSCwrpTCM9nBQKTw=w1299-h595)
 
 Para la documentación del API del marketplace ver el Read.me
 Vista general del servicio
