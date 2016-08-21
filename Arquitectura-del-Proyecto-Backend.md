@@ -296,7 +296,7 @@ Existen muchas implementaciones de JPA, entre las cuales están EclipseLink, Top
 
 Para realizar el mapeo entre las entidades de la aplicación y la base de datos, se utilizaron las anotaciones JPA. La figura muestra las anotaciones que se encuentran definidas en el código.
 
-![JPA Entities](https://lh3.googleusercontent.com/i_2ACkrjl-Mjz8eiWc0scZVM93EgLFgb0jDBt0oH2tFUVolRMeP6aEJAl7k4I9lMWlHyWx3RrwnuZSA=w1299-h551)
+![JPA Entities](https://lh4.googleusercontent.com/hnIs0lc2By4sXKTDDW_hR7m9cPDjjWMyZ2pQ4Pv_5ChXqgqYlf8xeMg7dLbcdQxLWh_em5nivivgku8=w1299-h551)
 
 **Diagrama de la base de datos**
 
