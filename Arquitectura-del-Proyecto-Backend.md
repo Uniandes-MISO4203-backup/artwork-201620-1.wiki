@@ -308,11 +308,11 @@ Para configurar el uso de EclipseLink en el proyecto JavaEE, es necesario inclui
 
 `<dependency>`
 
-    `<groupId>org.eclipse.persistence</groupId>`
+    <groupId>org.eclipse.persistence</groupId>
 
-    `<artifactId>eclipselink</artifactId>`
+    <artifactId>eclipselink</artifactId>
 
-    `<version>2.6.2</version>`
+    <version>2.6.2</version>
 
 `</dependency>`
 
@@ -326,35 +326,35 @@ Para la conexión a la base de datos durante el despliegue, se usará una conexi
 
 `<persistence version="2.0" xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd">`
 
-  `<persistence-unit name="ArtworkPU" transaction-type="JTA">`
+  <persistence-unit name="ArtworkPU" transaction-type="JTA">
 
-    `<provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>`
+    <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
 
-    `<jta-data-source>java:app/jdbc/Artwork</jta-data-source>`
+    <jta-data-source>java:app/jdbc/Artwork</jta-data-source>
 
-    `<class>co.edu.uniandes.csw.artwork.entities.ClientEntity</class>`
+    <class>co.edu.uniandes.csw.artwork.entities.ClientEntity</class>
 
-    `<class>co.edu.uniandes.csw.artwork.entities.ItemEntity</class>`
+    <class>co.edu.uniandes.csw.artwork.entities.ItemEntity</class>
 
-    `<class>co.edu.uniandes.csw.artwork.entities.ArtworkEntity</class>`
+    <class>co.edu.uniandes.csw.artwork.entities.ArtworkEntity</class>
 
-    `<class>co.edu.uniandes.csw.artwork.entities.ArtistEntity</class>`
+    <class>co.edu.uniandes.csw.artwork.entities.ArtistEntity</class>
 
-    `<class>co.edu.uniandes.csw.artwork.entities.ProductEntity</class>`
+    <class>co.edu.uniandes.csw.artwork.entities.ProductEntity</class>
 
-    `<class>co.edu.uniandes.csw.artwork.entities.CategoryEntity</class>`
+    <class>co.edu.uniandes.csw.artwork.entities.CategoryEntity</class>
 
-    `<properties>`
+    <properties>
 
-      `<property name="eclipselink.logging.level" value="FINE"/>`
+      <property name="eclipselink.logging.level" value="FINE"/>
 
-      `<property name="eclipselink.ddl-generation" value="create-or-extend-tables"/>`
+      <property name="eclipselink.ddl-generation" value="create-or-extend-tables"/>
 
-      `<property name="eclipselink.cache.type.default" value="NONE" />`
+      <property name="eclipselink.cache.type.default" value="NONE" />
 
-    `</properties>`
+    </properties>
 
-  `</persistence-unit>`
+  </persistence-unit>
 
 `</persistence>`
 
