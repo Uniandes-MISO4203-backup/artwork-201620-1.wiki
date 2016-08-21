@@ -35,11 +35,13 @@ La vista de desarrollo de la aplicación consta de 3 proyectos:
 Vista de desarrollo
 
 **Proyecto Maven**: contiene el archivo pom.xml general de la aplicación. Este proyecto define que la aplicación está compuesta de dos módulos: el módulo api y el módulo logic.
+
 **Proyecto API**: contiene los servicios RESTful y el FrontEnd de la aplicación.
+
 **Proyecto Logic**: El proyecto logic contiene los EJBs y la persistencia de la aplicación.
 El proceso de construcción y despliegue:
-1. **Construcción del BackEnd**: Para construir los proyectos del backend basta con ejecutar clean and build en el proyecto Maven. Dado que este tiene asociados los proyectos api y logic, estos también serán construidos.
 
+1. **Construcción del BackEnd**: Para construir los proyectos del backend basta con ejecutar clean and build en el proyecto Maven. Dado que este tiene asociados los proyectos api y logic, estos también serán construidos.
 2. **Despliegue del FrontEnd**: Inicialmente se debe instalar las dependencias usando el comando bower install. Después de esto, se da click derecho sobre el proyecto api y luego click en "Run" para el despliegue del proyecto.
 
 **Vista de despliegue**
