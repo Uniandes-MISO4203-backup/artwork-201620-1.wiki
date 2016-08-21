@@ -144,19 +144,19 @@ Interface del ejemplo: IArtistLogic
 
 `public interface IArtistLogic {`
 
-    `public int countArtists();`
+    public int countArtists();
 
-    `public List<ArtistEntity> getArtists();`
+    public List<ArtistEntity> getArtists();
 
-    `public List<ArtistEntity> getArtists(Integer page, Integer maxRecords);`
+    public List<ArtistEntity> getArtists(Integer page, Integer maxRecords);
 
-    `public ArtistEntity getArtist(Long id);`
+    public ArtistEntity getArtist(Long id);
 
-    `public ArtistEntity createArtist(ArtistEntity entity); `
+    public ArtistEntity createArtist(ArtistEntity entity); 
 
-    `public ArtistEntity updateArtist(ArtistEntity entity);`
+    public ArtistEntity updateArtist(ArtistEntity entity);
 
-    `public void deleteArtist(Long id);`
+    public void deleteArtist(Long id);
 
 `}`
 
