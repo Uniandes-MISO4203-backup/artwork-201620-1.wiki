@@ -2,7 +2,9 @@
 
 Este frontend ha sido desarrollado en [AngularJS 1.4.9](https://csw-uniandes.gitbooks.io/mp-architecture/content/GLOSSARY.html#angularjs). Ver [Conceptos básicos AngularJS](https://csw-uniandes.gitbooks.io/mp-architecture/content/chapters/angular-concepts.md) El frontend es una aplicación hecha con AngularJS, y se compone por tantos módulos (module en Angular) como conceptos maneja el marketplace. En nuestro ejemplo tenemos 6 módulos: artist, artwork, category, client, item, product.
 
-![Modulos](https://lh5.googleusercontent.com/Ynb9LK32bQ8wsIGfc2rVNZW4M_MEu3gnyW16CE_qIubbFmL7p2m577z5JU4L6bM4VdZuITorflGbPyo=w1050-h703-rw)
+![Modulos](http://drive.google.com/uc?export=view&id=0B24urLUP5iuRTWFZdENxWTlKbEE)
+
+
 
 **Estructura interna de los módulos**
 
@@ -100,6 +102,6 @@ Definición de los diferentes estados de un modulo.
 Definición de estados
 
 Para el modulo de Artwork se crea un estado por cada funcionalidad, esto quiere decir que se crea una URL para acceder a crear, eliminar, ver o listar un Book, así mismo se define un estado para las relaciones que tenga Artwork.
-![Estados](https://lh4.googleusercontent.com/4AP954p1FaAtqxzF09y3Y_FAbvkk-627Xr-HPBcgqgjvy7A65B8fHoSXSwcAwZ5xET5H5gzLr30TBYU=w1050-h703-rw)
+![Estados](http://drive.google.com/uc?export=view&id=0B24urLUP5iuRSHRqTHlTTU5UMlE)
 
 
