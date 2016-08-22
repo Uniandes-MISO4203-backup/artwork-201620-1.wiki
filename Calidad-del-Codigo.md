@@ -1,4 +1,4 @@
-# ** Resultado del análisis en SonarQube**
+# **Resultado del análisis en SonarQube**
 
 **Issues**
 
