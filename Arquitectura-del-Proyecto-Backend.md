@@ -20,7 +20,7 @@ El proceso de diseño del API REST consistió en:
 
 5. Los elementos en las colecciones deben tener una representación en JSON. 
 
-![Rest API](https://lh5.googleusercontent.com/72RmvbY-IaCN11vxCaXgwew4S1hHEnloOo-8unDzdZ3U9C-jcBVyotfAb1H9kDCfSCwrpTCM9nBQKTw=w1299-h595)
+![Rest API](https://drive.google.com/uc?export=view&id=0B2ryeBabRUz-S2MxX0pVQmQ1Tm8)
 
 Para la documentación del API del Artwork ver el [Read.me](https://github.com/Uniandes-MISO4203/artwork-201620-1/blob/master/README.md)
 
@@ -34,7 +34,7 @@ Cuando se realiza una petición al API REST, los datos enviados pasan por difere
 
 * Entity: POJOs anotado con @Entity.
 
-![Representacion API](https://lh3.googleusercontent.com/cM1P3wDT0OKLjJWvQJ9KcKepoS5_OHoGBHzVvMKsQschu72j1aZzRECpJtHJksCn0FQC7IIKIQIzemU=w1299-h595)
+![Representacion API](https://drive.google.com/uc?export=view&id=0B2ryeBabRUz-ckZsRndCX2lqaFk)
 
 **JSON**
 
@@ -296,7 +296,7 @@ Existen muchas implementaciones de JPA, entre las cuales están EclipseLink, Top
 
 Para realizar el mapeo entre las entidades de la aplicación y la base de datos, se utilizaron las anotaciones JPA. La figura muestra las anotaciones que se encuentran definidas en el código.
 
-![JPA Entities](https://lh4.googleusercontent.com/hnIs0lc2By4sXKTDDW_hR7m9cPDjjWMyZ2pQ4Pv_5ChXqgqYlf8xeMg7dLbcdQxLWh_em5nivivgku8=w1299-h551)
+![JPA Entities](https://drive.google.com/uc?export=view&id=0B2ryeBabRUz-Q3ZUbk9yMUx6eU0)
 
 **Diagrama de la base de datos**
 
@@ -389,5 +389,4 @@ Las entidades son el mapeo del ORM usado en la aplicación, es decir, JPA. Permi
 * **@OneToOne**: Establece una relación uno a uno entre dos entidades.
 
 * **@ManyToMany**: Establece una relación muchos a muchos.
-
 
