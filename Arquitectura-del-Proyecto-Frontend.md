@@ -22,7 +22,7 @@ Template:
 Define la vista para el módulo, los estilos visuales, la estructura de los elementos visuales y conecta dichos elementos con el comportamiento definido en el controlador.
 Por ejemplo, la vista funcional del módulo Artwork tiene la siguiente estructura:
 
-![Flow](https://lh6.googleusercontent.com/e0jfIW6Xt-z51NZWaUVdVlO3b20l07HGDLnteSTNOYPNeUn_uv8C3x12IxjzkCuwALmWFKPMmUCmpVU=w1050-h703)
+![Flow](http://drive.google.com/uc?export=view&id=0B24urLUP5iuRNWhPVkpjXzNkRUU)
 
 Como ilustra la imagen, el template hace uso del controller para definir el comportamiento de la vista. Así mismo, el controlador hace uso del modelo para establecer la estructura de los datos (y compartir dicha estructura con la vista), para realizar las peticiones RESTful.
 
@@ -75,7 +75,7 @@ Carpeta new:
 
 el comportamiento para crear una nueva instancia de un modulo.
 
-![Desarrollo](https://lh6.googleusercontent.com/5V1_j1970InMikIovWOJ0e56vE0sLO4iLWV9Bhw50eAANOFIdqjbCtAifNr2c8Fm4OJfqGJ5TV1llOA=w1050-h703)
+![Desarrollo](http://drive.google.com/uc?export=view&id=0B24urLUP5iuRQUlvd1JJV1Y4RFk)
 
 
 **Arquitectura de Artwork**
@@ -83,7 +83,7 @@ el comportamiento para crear una nueva instancia de un modulo.
 La aplicación de Artwork se encuentra estructurada por funcionalidad, donde para cada funcionalidad existe un módulo asociado.
 
 
-![Modulo](https://lh4.googleusercontent.com/WoOQIlwj8wQME98X7wgUCtb0GsE_inSxbIkGFtIwSZpAUdK7FebQEDt2VmZgT1WVYDwegbRpIStpeeo=w1050-h703)
+![Modulo](http://drive.google.com/uc?export=view&id=0B24urLUP5iuRUWFKWU45ejRGMkk)
 
 
 
