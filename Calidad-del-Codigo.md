@@ -1,5 +1,7 @@
 # **Resultado del análisis en SonarQube**
 
+El proyecto fue análizado por la herramienta SonarQube y los resultados pueden ser encontrados [aquí](http://157.253.238.75:9000/component_measures/?id=Artwork-Grupo-5)
+
 **Issues**
 
 ![Issues](https://drive.google.com/uc?export=view&id=0B2ryeBabRUz-MUhNV2IyX3gzU1U)
