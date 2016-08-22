@@ -7,6 +7,7 @@
 
 ### Estrategia del proyecto
    * [Riesgos](Riesgos)
+   * [Calidad del Código Actual](Calidad del Codigo)
 
 ### Arquitectura del Proyecto
    * [Introducción](Arquitectura del Proyecto)
