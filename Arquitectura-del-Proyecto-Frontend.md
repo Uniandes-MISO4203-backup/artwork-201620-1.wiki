@@ -22,7 +22,7 @@ Template:
 Define la vista para el módulo, los estilos visuales, la estructura de los elementos visuales y conecta dichos elementos con el comportamiento definido en el controlador.
 Por ejemplo, la vista funcional del módulo Artwork tiene la siguiente estructura:
 
-![Flow](http://drive.google.com/uc?export=view&id=0B24urLUP5iuRNWhPVkpjXzNkRUU)
+![Flow](http://drive.google.com/uc?export=view&id=0B24urLUP5iuRNnlqQmhiakdzMm8)
 
 Como ilustra la imagen, el template hace uso del controller para definir el comportamiento de la vista. Así mismo, el controlador hace uso del modelo para establecer la estructura de los datos (y compartir dicha estructura con la vista), para realizar las peticiones RESTful.
 
