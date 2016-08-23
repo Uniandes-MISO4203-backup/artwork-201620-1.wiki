@@ -2,7 +2,7 @@
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R018 |
 |Nombre caso de uso:| Avalúo de obras Artist |
-|Autor: | Sebastián Flórez |
+|Autor: | InnovArt |
 |Actor:| Artist, Client |
 |Resumen:| Se visualiza en los datos de un artista, la suma total del precio de sus obras de arte |
 |Precondición: | El usuario debe estar registrado en la aplicación, el usuario debe tener al menos una obra de arte en la aplicación, el usuario debe tener comentarios o temas de interés |
