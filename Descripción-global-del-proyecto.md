@@ -11,7 +11,7 @@ La organización MISO-4203-201620 ha sido contratada para desarrollar un marketp
 
 En general, el Marketplace debe permitir a los artistas, administrar (crear, actualizar, desplegar, eliminar) y/o publicar un obra de arte y asociarla a una categoría general o específica. Una obra de un artista puede ser expuesta en la galería mediante imágenes, videos o textos. De acuerdo con cada tipo, el sistema debe ajustar su vista para presentar el contenido en cuestión. El marketplace debe ofrecer la funcionalidad para que los artistas puedan registrarse junto con su hoja de vida y trayectoria.
 
-De igual forma, el marketplace debe permitir a los clientes buscar, leer comentarios, agregarlas a una lista de favoritos  y comprar las obras de arte ofrecidas dentro del marketplace.  La opción del servicio de pago debe permitir al comprador ver el valor total de la compra, ver el desglose de impuestos, seleccionar el tipo de tarjeta (crédito o débito), y completar la información correspondiente al pago.
+De igual forma, el marketplace debe permitir a los clientes buscar, leer comentarios, agregarlas a una lista de favoritos  y comprar las obras de arte ofrecidas dentro del marketplace. En el caso de algunas obras de arte como las pinturas, los clientes también pueden comprar un producto adicional como el marco de la pintura.  La opción del servicio de pago debe permitir al comprador ver el valor total de la compra, ver el desglose de impuestos, seleccionar el tipo de tarjeta (crédito o débito), y completar la información correspondiente al pago.
 
 Los artistas pueden estar muy interesados en manejar un blog sobre sus temas de interés o comentarios puntuales sobre sus obras de arte.
 
