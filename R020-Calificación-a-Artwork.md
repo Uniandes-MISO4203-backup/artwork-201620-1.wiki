@@ -4,7 +4,7 @@
 |Nombre caso de uso:| Añadir calificación a obra de arte por parte de un cliente. |
 |Autor: | InnovArt |
 |Actor:| Cliente |
-|Resumen:| El cliente debe poder ingresar una calificación a cualquiera de las obras de arte.
+|Resumen:| El cliente debe poder ingresar una calificación a la vez a cualquiera de las obras de arte.
  |
 |Precondición: | El cliente debe estar registrado en la aplicación. |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación. |
