@@ -20,5 +20,5 @@
 |R016 Añadir dimensiones y descripción Artwork|Pendiente|  | |
 |R017 Añadir comentario a Artwork|Pendiente|  | |
 |R018 Avalúo obras Artist|Pendiente|  | |
-|R019 Filtro de artista en Category|Pendiente|  | |
+|R019 Filtro de artista en Category|Implementado|  | |
 |R020 Calificación a Artwork|Pendiente|  | |
