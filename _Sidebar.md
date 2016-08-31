@@ -13,3 +13,6 @@
    * [Introducción](Arquitectura del Proyecto)
    * [Frontend](Arquitectura del Proyecto Frontend)
    * [Backend](Arquitectura del Proyecto Backend)
+
+### Retrospectiva
+   * [Conclusiones retrospectiva]Conclusiones retrospectiva
