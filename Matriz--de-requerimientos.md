@@ -22,8 +22,3 @@
 |R018 Avalúo obras Artist|Implementado|  | |
 |R019 Filtro de artista en Category|Implementado|  | |
 |R020 Calificación a Artwork|Implementado|  | |
-|R021 Implementación de pagos a obras de arte por parte del cliente (incluyendo stock)|Pendiente|  | |
-|R022 Actualización de contraseña |Pendiente|  | |
-|R023 Ver usuarios registrados y roles desde administrador|Pendiente|  | |
-|R024 Vista de artista desde cliente|Pendiente|  | |
-|R025 Incluir nuevos atributos a artista (Foto, trayectoria)|Pendiente|  | |
