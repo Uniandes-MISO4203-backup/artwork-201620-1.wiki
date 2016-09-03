@@ -1,0 +1,1 @@
+R025 Nuevos atributos a artista
