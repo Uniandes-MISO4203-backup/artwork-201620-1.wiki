@@ -1,0 +1,1 @@
+R024 Vista de artista desde cliente
