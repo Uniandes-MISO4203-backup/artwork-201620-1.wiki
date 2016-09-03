@@ -12,4 +12,4 @@ R021 Pagos
 |                        | 4. El usuario ingresa al resumen de compra. |
 |                        | 5. El usuario da click en aceptar compra. |
 |Postcondición:| Las obras compradas aparecen en un listado de obras de la propiedad del cliente. |
-|Caminos de excepción: |No se realiza compra si no existen obras.|
+|Caminos de excepción: |No se realiza compra si no existen obras.||
