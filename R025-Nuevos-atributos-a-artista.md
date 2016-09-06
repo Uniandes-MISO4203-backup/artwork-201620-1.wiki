@@ -12,5 +12,5 @@ R025 Nuevos atributos a artista
 |                        | 2. El usuario selecciona la opción Artwork del menú principal de la aplicación. |
 |                        | 3. El usuario llena/edita los campos de largo, ancho y descripción del formulario de creación o edición, según los requerimientos R005 y R006 respectivamente. |
 |                        | 4. El usuario sube una fotografia y edita su trayectoria profesionald, guarda cambios con el boton Save en el formulario. |
-|Postcondición:| Se puede ver en el catálogo la obra de arte con los nuevos campos|
+|Postcondición:| Se puede ver en el catálogo artista los nuevos campos(foto y trayectoria)|
 |Caminos de excepción: |  |
