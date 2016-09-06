@@ -4,7 +4,7 @@ R022 Actualización contraseña
 |---|---|
 |Id caso de uso:| R022   |
 |Nombre caso de uso:     | Actualizar contraseña|
-|Autor:                  | MISO-4203 |
+|Autor:                  | Innovart |
 |Actor:                  | Client, Artist, Admin|
 |Resumen:                | El Actor actualiza contraseña |
 |Precondición:           | El usuario está registrado |
