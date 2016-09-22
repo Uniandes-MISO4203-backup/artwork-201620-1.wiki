@@ -1,9 +1,9 @@
 # Requerimientos Implementados
 
-|Req |Perfil | Descripción| Desarrollador | Estado|
+|Req |Perfil | Desarrollador | Estado|
 |---------|--------|------------|------|------|
-|R016 Añadir dimensiones y descripción Artwork|Artist| Añadir campos de descripción y dimensiones a la entidad Artwork. [Detalle](R016 Añadir dimensiones y descripción Artwork) | Elkin Muñoz |Implementado
-|R017 Añadir comentario a Artwork|Client| Un cliente puede añadir comentarios a la obra de arte. [Detalle](R017 Añadir comentario a Artwork)| Alejandro Quintero |Implementado
-|R018 Avalúo obras Artist|Artist| El Artista debe poder visualizar el avaluo de sus obras de arte. [Detalle](R018 Avalúo obras Artist) | Elkin Muñoz |Implementado
-|R019 Filtro de artista en Category|Client| El usuario debe poder filtrar por artista en la galeria. [Detalle](R019 Filtro de artista en Category) | Sebastian Florez |Implementado
-|R020 Calificación a Artwork|Client| El usuario puede calificar una obra de arte. [Detalle](R020 Calificación a Artwork)| Juan Manuel Soto |Implementado
+|R021 Implementación de pagos a obras de arte por parte del cliente (incluyendo stock) [Detalle](R016 Añadir dimensiones y descripción Artwork)|Payment|Sebastián Flórez|Implementado
+|R022 Actualización de contraseña [Detalle](R017 Añadir comentario a Artwork)|Permisos| Alejandro Quintero |Implementado
+|R023 Ver usuarios registrados y roles desde administrador. [Detalle](R018 Avalúo obras Artist) |Permisos| Elkin Muñoz |Implementado
+|R024 Vista de artista desde cliente. [Detalle](R019 Filtro de artista en Category)|Client| Juan Manuel Soto|Implementado
+|R025 Incluir nuevos atributos a artista (Foto, trayectoria). [Detalle](R020 Calificación a Artwork)|Artist| Luis Carlos |Pendiente
