@@ -1,17 +1,17 @@
 **Aspectos positivos**
 * Se logró afianzar el conocimiento y uso de las tecnologías del proyecto.
-* Conocimiento de la arquitectura al 70% (percepción del grupo) --> Avance de curva de aprendizaje.
+* Conocimiento de la arquitectura al 85% (percepción del grupo) --> Avance de curva de aprendizaje.
 * Superación de dificultades en Frontend.
-* Disposición de la gran mayoría del equipo.
+* Disposición del equipo.
 * Colaboración y paciencia del equipo.
+* Autogestión grupal.
+* Luis Carlos, ha mejorado en terminos de participación.
+* Uso de versionamiento para el desarrollo de los requerimientos.
 
 **Aspectos negativos**
-* Demora logrando poner en marcha el proyecto base. Implicó una restricción de tiempo de desarrollo y completitud de algunos requerimientos.
-* Inasistencia de uno de los integrantes en actividades de seguimiento y de desarrollo.
+* Se propuso como meta una entrega definitva para el domingo 18 de septiembre de 2016 de los requerimientos, pero no se cumplio.
 
 **Aspectos a mejorar**
-* Dedicar menos tiempo tratando de solucionar errores y pedir asistencia de forma rápida.
-* Manejo de repositorio/versionamiento.
 * Dar formato del código.
-* Mensajes de commit y manejo de convención de mensajes de commit.
-* Considerar pruebas unitarias en desarrollo.
+* Mas activos en el seguimiento de las herramientas: SonarQube, Travis, Git y Teamwork.
+* Compromiso a la hora de realizar entregas según lo programado.
