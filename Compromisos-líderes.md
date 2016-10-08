@@ -1,6 +1,6 @@
 # Compromisos Líderes
 
-Para distribuir responsabilidades y mejorar la gestión del grupo se decidió asignar a cada integrante el liderazgo de una área específica. A continuación la asignación realizada:
+Para distribuir responsabilidades y mejorar la gestión del grupo se decidió asignar a cada integrante el liderazgo de un área específica. A continuación la asignación realizada:
 
 |Nombre| Asignación |
 |------|-----------|
