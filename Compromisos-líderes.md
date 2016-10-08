@@ -4,11 +4,11 @@ Para distribuir responsabilidades y mejorar la gestión del grupo se decidió as
 
 |Nombre| Asignación |
 |------|-----------|
-|   Juan Manuel Soto Valencia   |     Líder de Desarrollo      |     mansoto8@gmail.com      |       |
-|   Luis Carlos Díaz Bautista   |     Líder de Pruebas      |     luis.diaz8609@gmail.com      |       |
-|   Elkin Darío Muñoz Duarte   |     ed.munoz@uniandes.edu.co      |     elkin.dmd@gmail.com      |   Líder    |
-|   Alejandro Quintero Quintero   |     a.quintero10@uniandes.edu.co      |     alejandr0quinter0@yahoo.com      |       |
-|   Sebastian Florez   |     s.florez10@uniandes.edu.co      |     sfrsebastian@gmail.com      |       |
+|   Juan Manuel Soto Valencia   |     Líder de Desarrollo      |
+|   Luis Carlos Díaz Bautista   |     Líder de Pruebas      |
+|   Elkin Darío Muñoz Duarte   |     Líder de Planeación      |
+|   Alejandro Quintero Quintero   |     Líder de Diseño Web      |
+|   Sebastian Florez   |     Líder de Calidad      |
 
 1. No llegar tarde a clase
 2. Asistir a las reuniones pactadas
