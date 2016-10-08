@@ -37,5 +37,5 @@
    * [Riesgos](Riesgos Ciclo 3)
    * [Compromisos líderes](Compromisos líderes)
 
-### Lineamientos del proyecto
+### Lineamientos de desarrollo
    * Manejo del repositorio
