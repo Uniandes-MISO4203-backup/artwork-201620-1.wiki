@@ -15,6 +15,12 @@ A continuación se especifican las responsabilidades de cada uno de los líderes
 **Líder de Desarrollo**
 
 **Líder de Pruebas**
+* Verificar que los requerimientos estén implmentados en las fechas establecidas por cada ciclo.
+* Verificar que cada uno de los requerimientos cuente con su prueba correspondiente.
+* Cordinar la asignación de revisión por pares dentro del equipo de trabajo.
+* Llevar regsistro de los requemirimentos implementados con sus respectivas pruebas.
+* Avisar oportunamente al Líder de proceso y calidad acerca de requerimientos incompletos.
+* Hacer un informe con el reporte del estado de cada uno de los requerimientos(Estado de avance, resultados de puebas).
 
 **Líder de Planeación**
 * Elaborar un plan para el equipo y para cada miembro del equipo.
