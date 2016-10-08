@@ -2,7 +2,13 @@
 
 Para distribuir responsabilidades y mejorar la gestión del grupo se decidió asignar a cada integrante el liderazgo de una área específica. A continuación la asignación realizada:
 
-
+|Nombre| Asignación |
+|------|-----------|
+|   Juan Manuel Soto Valencia   |     Líder de Desarrollo      |     mansoto8@gmail.com      |       |
+|   Luis Carlos Díaz Bautista   |     Líder de Pruebas      |     luis.diaz8609@gmail.com      |       |
+|   Elkin Darío Muñoz Duarte   |     ed.munoz@uniandes.edu.co      |     elkin.dmd@gmail.com      |   Líder    |
+|   Alejandro Quintero Quintero   |     a.quintero10@uniandes.edu.co      |     alejandr0quinter0@yahoo.com      |       |
+|   Sebastian Florez   |     s.florez10@uniandes.edu.co      |     sfrsebastian@gmail.com      |       |
 
 1. No llegar tarde a clase
 2. Asistir a las reuniones pactadas
