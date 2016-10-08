@@ -36,6 +36,12 @@ A continuación se especifican las responsabilidades de cada uno de los líderes
 * Si uno o más miembros del equipo no reportan todos sus datos a tiempo, se reportara respectivamente
 
 **Líder de Diseño Web**
+* Se espera que los desarrollos cumplan con las reglas de diseño convenidas por el grupo
+* Cualquier corrección  o ajuste de issues no debe afectar el diseño actual
+* Se espera que cada decisión de diseño que se vaya a tomar sea consultada previamente
+* Se espera que los desarrollos tengan los permisos necesarios para que se desplieguen correctamente
+* Se espera que los desarrollos contribuyan con la usabilidad de la aplicación
+
 
 **Líder de Calidad**
 * Se espera que en los desarrollos individuales se tenga en cuenta las condiciones de calidad de sonar. No se deberían hacer commits con imports innecesarios, variables sin utilizar, manejo inadecuado de excepciones o code smells.
