@@ -13,6 +13,9 @@ Para distribuir responsabilidades y mejorar la gestión del grupo se decidió as
 A continuación se especifican las responsabilidades de cada uno de los líderes:
 
 **Líder de Desarrollo**
+*Garante de manejo adecuado de github
+*Seguimiento de Travis
+*Garantizar el estado de grafico de commits
 
 **Líder de Pruebas**
 * Verificar que los requerimientos estén implmentados en las fechas establecidas por cada ciclo.
