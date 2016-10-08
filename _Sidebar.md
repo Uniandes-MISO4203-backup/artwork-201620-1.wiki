@@ -38,4 +38,4 @@
    * [Compromisos líderes](Compromisos líderes)
 
 ### Lineamientos de desarrollo
-   * Manejo del repositorio
+   * [Manejo del repositorio](Manejo del repositorio)
