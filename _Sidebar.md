@@ -36,3 +36,6 @@
 ### Estrategia del proyecto
    * [Riesgos](Riesgos Ciclo 3)
    * [Compromisos líderes](Compromisos líderes)
+
+### Lineamientos del proyecto
+   * Manejo del repositorio
