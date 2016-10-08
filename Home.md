@@ -4,11 +4,11 @@
 
 |Nombre| Login uniandes | Correo gmail | Rol |
 |------|-----------|-----------|-------|
-|   Juan Manuel Soto Valencia   |     jm.soto569@uniandes.edu.co      |     mansoto8@gmail.com      |       |
-|   Luis Carlos Díaz Bautista   |     lc.diaz12@uniandes.edu.co      |     luis.diaz8609@gmail.com      |       |
-|   Elkin Darío Muñoz Duarte   |     ed.munoz@uniandes.edu.co      |     elkin.dmd@gmail.com      |   Líder    |
-|   Alejandro Quintero Quintero   |     a.quintero10@uniandes.edu.co      |     alejandr0quinter0@yahoo.com      |       |
-|   Sebastian Florez   |     s.florez10@uniandes.edu.co      |     sfrsebastian@gmail.com      |       |
+|   Juan Manuel Soto Valencia   |     jm.soto569@uniandes.edu.co      |     mansoto8@gmail.com      |  Líder de desarrollo     |
+|   Luis Carlos Díaz Bautista   |     lc.diaz12@uniandes.edu.co      |     luis.diaz8609@gmail.com      |   Líder de pruebas    |
+|   Elkin Darío Muñoz Duarte   |     ed.munoz@uniandes.edu.co      |     elkin.dmd@gmail.com      |   Líder de grupo y planeación   |
+|   Alejandro Quintero Quintero   |     a.quintero10@uniandes.edu.co      |     alejandr0quinter0@yahoo.com      |    Líder de soporte y diseño web   |
+|   Sebastian Florez   |     s.florez10@uniandes.edu.co      |     sfrsebastian@gmail.com      |   Líder de proceso y calidad    |
 
 # Reglas de Funcionamiento del Grupo
 
