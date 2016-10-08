@@ -17,6 +17,13 @@ A continuación se especifican las responsabilidades de cada uno de los líderes
 **Líder de Pruebas**
 
 **Líder de Planeación**
+* Elaborar un plan para el equipo y para cada miembro del equipo.
+* Todas las tareas del equipo deben desempeñarse en el ciclo de desarrollo.
+* El promedio de tiempo por tarea .
+* Precisión en el reporte del estado del equipo cada semana
+* Reportes semanales sobre el estado del equipo
+* Los miembros deben actualizarlas tareas oportunamente.
+* Si uno o más miembros del equipo no reportan todos sus datos a tiempo, se reportara respectivamente
 
 **Líder de Diseño Web**
 
