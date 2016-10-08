@@ -34,5 +34,5 @@
    * [Requerimientos Ciclo 3](Requerimientos Ciclo 3)
 
 ### Estrategia del proyecto
-   * [Riesgos](Riesgos)
+   * [Riesgos Ciclo 3](Riesgos)
    * [Compromisos líderes](Compromisos líderes)
