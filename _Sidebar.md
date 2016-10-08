@@ -30,5 +30,8 @@
    * [Conclusiones retrospectiva](Conclusiones ciclo 2)
 
 ## Ciclo 3
-   * [Compromisos líderes](Compromisos líderes)
+### Inicio   
    * [Requerimientos Ciclo 3](Requerimientos Ciclo 3)
+### Estrategia del proyecto
+   * [Riesgos](Riesgos)
+   * [Compromisos líderes](Compromisos líderes)
