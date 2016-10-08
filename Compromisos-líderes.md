@@ -21,3 +21,9 @@ A continuación se especifican las responsabilidades de cada uno de los líderes
 **Líder de Diseño Web**
 
 **Líder de Calidad**
+* Se espera que en los desarrollos individuales se tenga en cuenta las condiciones de calidad de sonar. No se deberían hacer commits con imports innecesarios, variables sin utilizar, manejo inadecuado de excepciones o code smells.
+*Para realizar un merge con desarrollo se debe consultar con el equipo y garantizar que Travis esté en verde y se tengan las respectivas pruebas desarrolladas.
+*Las pruebas de funcionalidades nuevas deben cumplir con el 100% de cubrimiento.
+*Cada integrante debe notificar oportunamente su finalización de trabajo para la evaluación de pares.
+*La revisión de pares deberá resultar en el diligenciamiento del formato proporcionado por el líder de calidad.
+*Se espera de cada integrante que realice la documentación de los requerimientos que desarrolla. Caso de uso y especificación del requerimiento.
