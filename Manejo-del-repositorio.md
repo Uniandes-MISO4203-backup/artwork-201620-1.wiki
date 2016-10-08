@@ -5,6 +5,8 @@ Para el versionamiento de la aplicación se van a manejar tres ramas principales
    * Ramas secundarias: en cada una de estas ramas se realiza el desarrollo de un requerimiento especifico. Posteriormente este desarrollo se debe integrar con la rama de desarrollo. El nombre de la rama debe corresponder con el código del requerimiento (Ej. R024).
 
 El esquema de trabajo en cuanto al manejo del repositorio a lo largo de la iteración se detalla a continuación:
-1. Al iniciar la iteración se debe sincronizar master y desarrollo (Deben ser exactamente iguales)
-2. Cada desarrollador debe crear una nueva
 
+1. Al iniciar la iteración se debe sincronizar master y desarrollo (Deben ser exactamente iguales)
+2. Al iniciar el desarrollo de los requerimientos cada desarrollador debe crear una nueva rama a partir de la rama de desarrollo para el desarrollo del requerimiento. 
+3. Cuando el desarrollador finalice el desarrollo del requerimiento (Incluyendo pruebas) debe integrar sus cambios en la rama de desarrollo.
+4.  
