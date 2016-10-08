@@ -13,7 +13,7 @@ El esquema de trabajo en cuanto al manejo del repositorio a lo largo de la itera
 
 1. Al iniciar la iteración se debe sincronizar master y desarrollo (Deben ser exactamente iguales)
 2. Al iniciar el desarrollo de los requerimientos cada desarrollador debe crear una nueva rama a partir de la rama de desarrollo para el desarrollo del requerimiento. 
-3. Cuando el desarrollador finalice el desarrollo del requerimiento (Incluyendo pruebas) debe integrar sus cambios en la rama de desarrollo.
+3. Cuando el desarrollador finalice el desarrollo del requerimiento (Incluyendo pruebas unitarias exitosas) debe integrar sus cambios en la rama de desarrollo.
 4.  Cuando se finalicen todos los desarrollos se debe integrar la rama Sonarqube con los cambios existentes en la rama de desarrollo.
 5. Se debe realizar la corrección de issues en la rama sonarqube. 
 6. Una vez finalizado la corrección de issues se debe integrar la rama sonarqube con la rama Master.
