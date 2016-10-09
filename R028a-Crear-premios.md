@@ -10,6 +10,6 @@
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación usando caso de uso de R001 |
 |                        | 2. El usuario selecciona la opción de Premios del menu principal. |
 |                        | 3. El usuario presiona crear premio y diligencia el formulario|
-|                        | 4. El premio se agrega a la lista de premios |
+|                        | 4. El premio se agrega a la lista de premios de la plataforma|
 |Postcondición:|  |
 |Caminos de excepción: ||
