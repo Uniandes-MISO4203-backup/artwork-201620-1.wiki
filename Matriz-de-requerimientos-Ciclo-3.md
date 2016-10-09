@@ -17,4 +17,4 @@
 |R036|           |        |               |             |             |       
 |R037|           |        |               |             |             |       
 |R038|           |        |               |             |             |       
-|R039|           |        |               |             |             |       
+|R039| Redirección a vista de detalle de obra [Detalle](R039 Detalle de obra)|Sin implementar|               |             |             |       
