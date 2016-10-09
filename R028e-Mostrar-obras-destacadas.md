@@ -1,7 +1,7 @@
 |  | |
 |----------------------|--------------------|
 |Id caso de uso:| R028e 
-|Nombre caso de uso:| Visualizar obras destacadas en artwork
+|Nombre caso de uso:| Mostrar obras premiadas, ultimas adquiridas y obra del mes en artwork
 |Autor: | InnoVart 
 |Actor:| Visitante, Artist, Client, Administrator
 |Resumen:| El usuario puede visualizar las obras destacadas en la vista de artwork.
