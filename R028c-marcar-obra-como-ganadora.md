@@ -10,4 +10,4 @@
 |                        | 2. El usuario selecciona la obra a marcar 
 |                        | 3. El usuario indica el premio que desea agregarle a la obra
 |Postcondición:| Se agrega el premio a la lista de premios de la obra
-|Caminos de excepción: ||
+|Caminos de excepción: |Un premio solo puede ser agregado a una obra|
