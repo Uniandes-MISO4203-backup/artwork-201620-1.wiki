@@ -31,7 +31,7 @@
 
 ## Ciclo 3
 ### Inicio   
-   * [Matriz de requerimientos Ciclo 3](Matriz de requerimientos Ciclo 3)
+   * [Matriz de requerimientos](Matriz de requerimientos Ciclo 3)
 
 ### Estrategia del proyecto
    * [Riesgos](Riesgos Ciclo 3)
