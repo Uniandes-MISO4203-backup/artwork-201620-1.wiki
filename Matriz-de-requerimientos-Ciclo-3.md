@@ -9,7 +9,7 @@
 |R028e|Mostrar obras premiadas, ultimas adquiridas y obra del mes en artwork [Detalle](R028e Mostrar obras destacadas)|Sin implementar|               |             |             | 
 |R029|           |        |               |             |             |       
 |R030|           |        |               |             |             |       
-|R031|           |        |               |             |             |       
+|R031| Compra de obra desde artwork [Detalle](R031 Comprar desde artwork)|Sin implementar|               |             |             |       
 |R032|           |        |               |             |             |       
 |R033|           |        |               |             |             |       
 |R034|           |        |               |             |             |       
