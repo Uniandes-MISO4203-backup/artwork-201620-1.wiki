@@ -1,5 +1,3 @@
-# Matriz de requerimientos 
-
 |ID  | Nombre    |Estado  | Desarrollador | Revisado por| Comentarios | Fecha |
 |----|-----------|--------|---------------|-------------|-------------|-------|
 |R026|           |        |               |             |             | 
