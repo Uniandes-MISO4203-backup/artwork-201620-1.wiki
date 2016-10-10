@@ -1,16 +1,16 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R029a |
-|Nombre caso de uso:| ver menu de operaciones crud al hacer click sobre obra de arte |
+|Nombre caso de uso:| ver menu de operaciones crud y artworks en menu desplegable|
 |Autor: | InnoVart |
 |Actor:| artista |
-|Resumen:| Como artista debo poder ver las operaciones crud desplegarse en un popover al hacer click en artwork en la vista de artista
+|Resumen:| Como artista debo poder ver las operaciones crud desplegarse al hacer click en menu en la vista de detalle de artista
  |
 |Precondición: |Ninguna |
-|Curso básico de eventos:| 1. El artista accede a la aplicación a través de caso de uso R001 |
-|                        | 2. El artista hace click sobre el nombre de una obra de arte|
-|                        | 3. El artista puede ver las operaciones crud desplegarse en un popover|
-                         | 4. El artista puede hacer click en cualquier opción del menu popover |
+|Curso básico de eventos:| 1. El artista selecciona opción detail en vista artista |
+|                        | 2. El artista hace click en menu en la vista detalle|
+|                        | 3. El artista puede ver las operaciones crud y artworks en menu desplegable |
+                         | 4. El artista puede seleccionar cualquier opción de menu |
 |                        
 |Postcondición:|  |
 |Caminos de excepción: ||
