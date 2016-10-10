@@ -10,7 +10,7 @@
 |R028d|Seleccionar un premio a mostrar desde administrador [Detalle](R028d Premio a mostrar)|Sin implementar|               |             |             | 
 |R028e|Mostrar obras premiadas, ultimas adquiridas y obra del mes en artwork [Detalle](R028e Mostrar obras destacadas)|Sin implementar|               |             |             | 
 |R029a|ver menu de acciones para artworks en vista artista [Detalle](R029a menu de acciones para artworks en vista artista)|sin implementar        |               |             |             |  
-|R029b|ver menu de acciones para artworks en vista artista [Detalle](R029b menu de acciones para artworks en vista artista)|sin implementar        |               |             |             |     
+|R029b|editar visibilidad de artwork [Detalle](R029b visibilidad de artwork)|sin implementar        |               |             |             |     
 |R030|           |        |               |             |             |       
 |R031| Compra de obra desde artwork [Detalle](R031 Comprar desde artwork)|Sin implementar|               |             |             |       
 |R032|           |        |               |             |             |       
