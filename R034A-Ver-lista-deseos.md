@@ -10,6 +10,6 @@
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación usando caso de uso de R001 |
 |                        | 2. El usuario accede a la opción "lista de deseos"|
 |                        | 3. El usuario puede acceder directamente a la información de la obra para poder comentar, calificar o comprar|
-|                        | El usuario puede remover obras de arte ingresadas a la lista de deseos|
+|                        | 4. El usuario puede remover obras de arte ingresadas a la lista de deseos|
 |Postcondición:|  |
 |Caminos de excepción: ||
