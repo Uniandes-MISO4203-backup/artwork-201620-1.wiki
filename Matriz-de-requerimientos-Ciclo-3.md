@@ -1,6 +1,6 @@
 |ID  | Nombre    |Estado  | Desarrollador | Revisado por| Comentarios | Fecha |
 |----|-----------|--------|---------------|-------------|-------------|-------|
-|R026a|ver landing page [Detalle](RO26a landing page)|sin implementar|               |             |             | 
+|R026a|ver landing page [Detalle](R026a landing page)|sin implementar|               |             |             | 
 |R026b|ver galeria de artworks [Detalle](R026b galeria de artworks)|sin implementar|               |             |             |       
 |R027|Acceso a la aplicación como visitante [Detalle](R027 Acceso visitante)|Sin implementar        |               |             |             |       
 |R028a|Crear premios desde administrador [Detalle](R028a Crear premios)|Sin implementar|               |             |             | 
