@@ -1,6 +1,6 @@
 |ID  | Nombre    |Estado  | Desarrollador | Revisado por| Comentarios | Fecha |
 |----|-----------|--------|---------------|-------------|-------------|-------|
-|R026|           |        |               |             |             |       
+|R026a|ver landing page [Detalle](landing page)|sin implementar|               |             |             |       
 |R027|Acceso a la aplicación como visitante [Detalle](R027 Acceso visitante)|Sin implementar        |               |             |             |       
 |R028a|Crear premios desde administrador [Detalle](R028a Crear premios)|Sin implementar|               |             |             | 
 |R028b|Seleccionar una obra del mes desde administrador [Detalle](R028b Seleccionar obra del mes) |Sin implementar|               |             |             | 
