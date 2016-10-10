@@ -1,7 +1,7 @@
 |ID  | Nombre    |Estado  | Desarrollador | Revisado por| Comentarios | Fecha |
 |----|-----------|--------|---------------|-------------|-------------|-------|
 |R026|           |        |               |             |             |       
-|R027|           |        |               |             |             |       
+|R027|Acceso a la aplicación como visitante [Detalle](R027 Acceso visitante)|Sin implementar        |               |             |             |       
 |R028a|Crear premios desde administrador [Detalle](R028a Crear premios)|Sin implementar|               |             |             | 
 |R028b|Seleccionar una obra del mes desde administrador [Detalle](R028b Seleccionar obra del mes) |Sin implementar|               |             |             | 
 |R028c|Marcar una obra como ganadora de una premio desde administrador [Detalle](R028c marcar obra como ganadora)|Sin implementar|               |             |             |   
@@ -12,8 +12,9 @@
 |R031| Compra de obra desde artwork [Detalle](R031 Comprar desde artwork)|Sin implementar|               |             |             |       
 |R032|           |        |               |             |             |       
 |R033|           |        |               |             |             |       
-|R034|           |        |               |             |             |       
-|R035|           |        |               |             |             |       
+|R034A|Ver lista de deseos [Detalle](R034A Ver lista deseos)|Sin implementar|               |             |         |       
+|R034B|Item en lista de deseos [Detalle](R034B Item lista deseos)|Sin implementar|              |             |     |
+|R035|Banner aplicación [Detalle](R035 Banner aplicacion)|Sin implementar|               |             |          |       
 |R036|           |        |               |             |             |       
 |R037|           |        |               |             |             |       
 |R038|           |        |               |             |             |       
