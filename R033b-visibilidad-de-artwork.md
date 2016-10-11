@@ -1,6 +1,6 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R029b |
+|Id caso de uso:| R033b |
 |Nombre caso de uso:| editar visibilidad de artwork |
 |Autor: | InnoVart |
 |Actor:| artista |
