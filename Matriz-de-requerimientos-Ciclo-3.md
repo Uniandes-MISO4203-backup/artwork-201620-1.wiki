@@ -18,6 +18,8 @@
 |R032b|Ver las calificaciones de una obra de arte en su detalle [Detalle](R032b Ver las calificaciones de una obra en su detalle)|Sin implementar               |             |             | 
 |R032c|Ver la categoría de una obra de arte en su detalle [Detalle](R032c Ver la categoría de una obra en su detalle)|Sin implementar               |             |             |       
 |R033|Mejorar la interfaz visual de visualización de las calificaciones y los comentarios [Detalle](R033 Mejorar la interfaz visual de visualización de las calificaciones y los comentarios)|Sin implementar               |             |             | 
+|R033a|ver menu de acciones para artworks en vista artista [Detalle](R033a menu de acciones para artworks en vista artista)|sin implementar        |               |             |             |  
+|R033b|editar visibilidad de artwork [Detalle](R033b visibilidad de artwork)|sin implementar        |               |             |             |  
 |R034A|Ver lista de deseos [Detalle](R034A Ver lista deseos)|Sin implementar|               |             |         |       
 |R034B|Item en lista de deseos [Detalle](R034B Item lista deseos)|Sin implementar|              |             |     |
 |R035|Banner aplicación [Detalle](R035 Banner aplicacion)|Sin implementar|               |             |          |       
