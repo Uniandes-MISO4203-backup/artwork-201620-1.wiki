@@ -1,14 +1,14 @@
 |  | |
 |----------------------|--------------------|
-|Id caso de uso:| R031
-|Nombre caso de uso:| Comprar desde artwork
+|Id caso de uso:| R030
+|Nombre caso de uso:| Crear datos iniciales de prueba
 |Autor: | InnoVart 
-|Actor:| Client
-|Resumen:| El usuario puede comprar una obra desde la vista de artwork
-|Precondición: |Debe haber al menos una obra de arte 
-|Curso básico de eventos:| 1. El usuario ingresa a la aplicación usando caso de uso de R001 
-|                        | 2. El usuario selecciona la opción de artworks
-|                        | 3. El usuario da click en comprar sobre la obra que desea adquirir
-|                        | 4. Se despliega un modal pidiendo cantidad a comprar
-|                        | 5. El usuario da click en comprar
+|Actor:| Administrador
+|Resumen:| La aplicación debe venir con datos de prueba de todas las entidades
+|Precondiciones: | 
+|1.|Se deben tener creados usuarios específicos en Stormpath (Los usuarios no serán generados automáticamente)|
+|2.|La base de datos no debe tener ningún dato|
+|Curso básico de eventos:| 1. El administrador de la aplicación sube la aplicación al servidor que tiene conexión a la base de datos. 
+|                        | 2. Al cargarse la aplicación se generaran datos de prueba en la base de datos para las entidades de Artista, Obras de Arte y Categorías.
+|                        | 3. Al ingresar a la aplicación se 
 |Caminos de excepción: ||
