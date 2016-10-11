@@ -1,6 +1,6 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R029a |
+|Id caso de uso:| R033a |
 |Nombre caso de uso:| ver menu de operaciones crud y artworks en menu desplegable|
 |Autor: | InnoVart |
 |Actor:| artista |
