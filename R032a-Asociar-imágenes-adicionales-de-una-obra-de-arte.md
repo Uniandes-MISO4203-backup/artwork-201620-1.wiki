@@ -1,6 +1,6 @@
 |  | |
 |----------------------|--------------------|
-|Id caso de uso:| R030
+|Id caso de uso:| R032a
 |Nombre caso de uso:| Asociar imágenes adicionales a una obra de arte
 |Autor: | InnoVart 
 |Actor:| Cliente
