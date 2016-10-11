@@ -4,10 +4,7 @@
 |Nombre caso de uso:| ver información basica en el perfil
 |Autor: | InnoVart 
 |Actor:| Usuario
-|Resumen:| Cuando el usuario entra a la vista de su perfil, encuentra información acerca su estado de cuenta
-*a
-*b
-*c
+|Resumen:| Cuando el usuario entra a la vista de su perfil, encuentra información acerca su estado de cuenta *a *b *c
 |Precondiciones: | 
 |1.|Se deben tener creados usuarios específicos en Stormpath (Los usuarios no serán generados automáticamente)|
 |2.|La base de datos no debe tener ningún dato|
