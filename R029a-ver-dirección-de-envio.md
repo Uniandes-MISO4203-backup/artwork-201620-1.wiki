@@ -1,6 +1,6 @@
 |  | |
 |----------------------|--------------------|
-|Id caso de uso:| R029A
+|Id caso de uso:| R029a
 |Nombre caso de uso:| ver dirección de envio
 |Autor: | InnoVart 
 |Actor:| Usuario
