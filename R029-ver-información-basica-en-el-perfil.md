@@ -1,10 +1,10 @@
 |  | |
 |----------------------|--------------------|
-|Id caso de uso:| R029
-|Nombre caso de uso:| ver información basica en el perfil
+|Id caso de uso:| R029A
+|Nombre caso de uso:| ver dirección de envio
 |Autor: | InnoVart 
 |Actor:| Usuario
-|Resumen:| Cuando el usuario entra a la vista de su perfil, encuentra información acerca su estado de cuenta *a *b *c
+|Resumen:| Cuando el usuario entra a la vista de su perfil, puede ver la dirección de envio regsitrada en su cuenta
 |Precondiciones: | 
 |1.|Se deben tener creados usuarios específicos en Stormpath (Los usuarios no serán generados automáticamente)|
 |2.|La base de datos no debe tener ningún dato|
