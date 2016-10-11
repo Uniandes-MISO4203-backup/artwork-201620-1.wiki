@@ -1,6 +1,6 @@
 |  | |
 |----------------------|--------------------|
-|Id caso de uso:| R032b
+|Id caso de uso:| R032c
 |Nombre caso de uso:| Ver la categoría de una obra en su detalle
 |Autor: | InnoVart 
 |Actor:| Cliente
