@@ -5,7 +5,7 @@
 |Autor: | InnoVart 
 |Actor:| Usuario
 |Resumen:| Cuando el usuario entra a la vista de su perfil, puede ver la dirección de envio regsitrada en su cuenta.
-|Precondiciones: | 
+|Precondiciones: | Haber registrado una dirección de envio en el perfil de usuario.
 |1.|Se deben tener creados usuarios específicos en Stormpath (Los usuarios no serán generados automáticamente)|
 |2.|La base de datos no debe tener ningún dato|
 |Curso básico de eventos:| 1. El administrador de la aplicación sube la aplicación al servidor que tiene conexión a la base de datos. 
