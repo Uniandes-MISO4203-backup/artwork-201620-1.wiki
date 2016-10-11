@@ -25,7 +25,10 @@
 |R034A|Ver lista de deseos [Detalle](R034A Ver lista deseos)|Sin implementar|               |             |         |       
 |R034B|Item en lista de deseos [Detalle](R034B Item lista deseos)|Sin implementar|              |             |     |
 |R035|Banner aplicación [Detalle](R035 Banner aplicacion)|Sin implementar|               |             |          |       
-|R036|           |        |               |             |             |       
+|R036a|Agregar atributo de categoria a obra [Detalle] Atributo de Categoria a Obra       |Sin Emplementar        |               |             |             |       
+|R036b|           |        |               |             |             |       
+|R036c|           |        |               |             |             |       
+|R036d|           |        |               |             |             |       
 |R037|           |        |               |             |             |       
 |R038|           |        |               |             |             |       
 |R039| Redirección a vista de detalle de obra [Detalle](R039 Detalle de obra)|Sin implementar|               |             |             |       
