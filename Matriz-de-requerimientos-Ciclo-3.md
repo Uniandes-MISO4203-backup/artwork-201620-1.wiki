@@ -15,7 +15,8 @@
 |R030|Crear datos iniciales de prueba [Detalle](R030 Crear datos iniciales de prueba)|Sin implementar        |               |             |             |       
 |R031| Compra de obra desde artwork [Detalle](R031 Comprar desde artwork)|Sin implementar|               |             |             |       
 |R032a|Asociar imágenes adicionales de una obra de arte [Detalle](R032a Asociar imágenes adicionales de una obra de arte)|Sin implementar               |             |             | 
-|R032b|Ver las calificaciones de una obra en su detalle [Detalle](R032b Ver las calificaciones de una obra en su detalle)|Sin implementar               |             |             |       
+|R032b|Ver las calificaciones de una obra de arte en su detalle [Detalle](R032b Ver las calificaciones de una obra en su detalle)|Sin implementar               |             |             | 
+|R032c|Ver la categoría de una obra de arte en su detalle [Detalle](R032b Ver la categoría de una obra en su detalle)|Sin implementar               |             |             |       
 |R033|           |        |               |             |             |       
 |R034A|Ver lista de deseos [Detalle](R034A Ver lista deseos)|Sin implementar|               |             |         |       
 |R034B|Item en lista de deseos [Detalle](R034B Item lista deseos)|Sin implementar|              |             |     |
