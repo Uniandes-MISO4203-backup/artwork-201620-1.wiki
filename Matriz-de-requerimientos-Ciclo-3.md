@@ -27,7 +27,7 @@
 |R035|Banner aplicación [Detalle](R035 Banner aplicacion)|Sin implementar|               |             |          |       
 |R036a|Agregar atributo de categoria a obra [Detalle] (Atributo de Categoria a Obra)|Sin Emplementar        |               |             |             |       
 |R036b|Agregar atributo de lista de premios a obra [Detalle] (Atributo de premio a Obra)|Sin Emplementar  |               |             |             |       
-|R036c|Agregar atributo de lugares donde se ha exibido a obra [Detalle] (Atributo de ehibiciones a Obra)|Sin Emplementar  |               |             |             |       
+|R036c|Agregar atributo de lugares donde se ha exhicibido la obra [Detalle] (Atributo de exhibiciones a Obra)|Sin Emplementar  |               |             |             |       
 |R036d|Agregar atributo de precio a obra [Detalle] (Atributo de precio a Obra)|Sin Emplementar  |               |             |             |       
 |R037|           |        |               |             |             |       
 |R038|           |        |               |             |             |       
