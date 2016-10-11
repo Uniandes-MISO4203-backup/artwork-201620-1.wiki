@@ -28,6 +28,7 @@ A continuación se especifican las responsabilidades de cada uno de los líderes
     * Garante de manejo adecuado de github
     * Seguimiento de Travis
     * Garantizar el estado de grafico de commits
+    * Dar soporte a los demás integrantes del equipo sobre el proceso de desarrollo de la aplicación (Integración continua, manejo de repositorio, entre otros).
 	
 4. **Líder de soporte y diseño web**
     * Manejo de Stormpath.
