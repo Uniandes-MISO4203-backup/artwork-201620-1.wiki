@@ -1,6 +1,5 @@
 |ID  | Nombre    |Estado  | Desarrollador | Revisado por| Comentarios | Fecha |
 |----|-----------|--------|---------------|-------------|-------------|-------|
-|R026a|ver landing page [Detalle](R026a landing page)|sin implementar|               |             |             | 
 |R026b|ver galeria de artworks en slideshow [Detalle](R026b galeria de artworks)|sin implementar|               |             |             |    
 |R026c|ver menus en barra principal [Detalle](R026c menus barra principal)|sin implementar|               |             |             |    
 |R026d|ver las opciones detail,edit y delete en una ventana popover en todas las vistas  [Detalle](R026d opciones detail, edit y delete en popover)|sin implementar|               |             |             |  
