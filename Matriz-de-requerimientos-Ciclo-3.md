@@ -9,7 +9,7 @@
 |R028c|Marcar una obra como ganadora de una premio desde administrador [Detalle](R028c marcar obra como ganadora)|Sin implementar|               |             |             |   
 |R028d|Seleccionar un premio a mostrar desde administrador [Detalle](R028d Premio a mostrar)|Sin implementar|               |             |             | 
 |R028e|Mostrar obras premiadas, ultimas adquiridas y obra del mes en artwork [Detalle](R028e Mostrar obras destacadas)|Sin implementar|               |             |             | 
-|R029a| Cuando el usuario visita su perfil ve información de su domicilio [Detalle](R029a ver dirección de envio) |Sin implementar       |               |             |             |
+|R029a| Cuando el usuario visita su perfil ve información de su domicilio [Detalle](R029a ver dirección de domicilio) |Sin implementar       |               |             |             |
 |R029b| Cuando el usuario visita su perfil ve información de sus compras[Detalle](R029a ver dirección de facturación) |Sin implementar       |               |             |             |
 |R029c| Cuando el usuario visita su perfil ve resumen de su wishlist [Detalle](R029c ver wishlist) |Sin implementar       |               |             |             |
 |R029d| Cuando el usuario visita su perfil ve información de obras compradas anteriormente [Detalle](R029d ver obras compradas) |Sin implementar       |               |             |             |
