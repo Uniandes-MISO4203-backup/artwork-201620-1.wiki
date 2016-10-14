@@ -30,5 +30,5 @@
 |R036d|Agregar atributo de precio a obra [Detalle] (Atributo de precio a Obra)|Sin Implementar  |               |             |             |       
 |R037|           |        |               |             |             |       
 |R038a|Mejorar la presentación de las calificaciones[Detalle] (Mejorar la presentación de las calificaciones)|Sin Implementar |               |             |             |
-|R038b|Mejorar la presentación de comentarios de una obra [Detalle] (Mejorar la presentación de las calificaciones)|Sin Implementar |               |             |             |       
+|R038b|Mejorar la presentación de comentarios de una obra [Detalle] (Mejorar la presentación de los comentarios de una obra)|Sin Implementar |               |             |             |       
 |R039| Redirección a vista de detalle de obra [Detalle](R039 Detalle de obra)|Sin implementar|               |             |             |       
