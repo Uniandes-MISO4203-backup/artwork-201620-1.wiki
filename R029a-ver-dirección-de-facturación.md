@@ -10,5 +10,5 @@
 |2.|La base de datos no debe tener ningún dato|
 |Curso básico de eventos:| 1. El usuario se autentica en la aplicación
 |                        | 2. Al cargarse la aplicación se ingresa a la opción de configuración del usuario
-|                        | 3. Al ingresar se ven los datos de domicilio de facturación
+|                        | 3. Al ingresar se ven los datos de domicilio de facturación.
 |Caminos de excepción: ||
