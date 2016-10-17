@@ -21,4 +21,4 @@
 |R017 Añadir comentario a Artwork|Implementado|  | |
 |R018 Avalúo obras Artist|Implementado|  | |
 |R019 Filtro de artista en Category|Implementado|  | |
-|R020 Calificación a Artwork|Implementado|  | |
+|R020 Añadir calificación a Artwork|Implementado|  | |
