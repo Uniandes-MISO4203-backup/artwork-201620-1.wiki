@@ -1,6 +1,6 @@
 |ID  | Nombre    |Estado  | Desarrollador | Revisado por| Comentarios | Fecha |
 |----|-----------|--------|---------------|-------------|-------------|-------|
-|R026a|Actualizar el look & feel de la aplicación [Detalle](R026a menus barra principal)|sin implementar|   Elkin Muñoz            |             |             |    
+|R026a|Actualizar el look & feel de la aplicación [Detalle](R026a Actualizar el look & feel de la aplicación)|sin implementar|   Elkin Muñoz            |             |             |    
 |R026b|ver galeria de artworks en slideshow [Detalle](R026b galeria de artworks)|sin implementar|      Sebastian Florez         |             |             |    
 |R026c|ver menus en barra principal [Detalle](R026c menus barra principal)|sin implementar|   Elkin Muñoz            |             |             |    
 |R026d|ver las opciones detail,edit y delete en una ventana popover en todas las vistas  [Detalle](R026d opciones detail, edit y delete en popover)|sin implementar|    Sebastian Florez           |             |             |  
