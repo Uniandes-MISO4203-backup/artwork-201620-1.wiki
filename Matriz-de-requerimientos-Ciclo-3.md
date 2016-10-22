@@ -1,9 +1,10 @@
 |ID  | Nombre    |Estado  | Desarrollador | Revisado por| Comentarios | Fecha |
 |----|-----------|--------|---------------|-------------|-------------|-------|
-|R026b|ver galeria de artworks en slideshow [Detalle](R026b galeria de artworks)|sin implementar|               |             |             |    
-|R026c|ver menus en barra principal [Detalle](R026c menus barra principal)|sin implementar|               |             |             |    
-|R026d|ver las opciones detail,edit y delete en una ventana popover en todas las vistas  [Detalle](R026d opciones detail, edit y delete en popover)|sin implementar|               |             |             |  
-|R027|Acceso a la aplicación como visitante [Detalle](R027 Acceso visitante)|Sin implementar        |               |             |             |       
+|R026a|Actualizar el look & feel de la aplicación [Detalle](R026a menus barra principal)|sin implementar|   Elkin Muñoz            |             |             |    
+|R026b|ver galeria de artworks en slideshow [Detalle](R026b galeria de artworks)|sin implementar|      Sebastian Florez         |             |             |    
+|R026c|ver menus en barra principal [Detalle](R026c menus barra principal)|sin implementar|   Elkin Muñoz            |             |             |    
+|R026d|ver las opciones detail,edit y delete en una ventana popover en todas las vistas  [Detalle](R026d opciones detail, edit y delete en popover)|sin implementar|    Sebastian Florez           |             |             |  
+|R027|Acceso a la aplicación como visitante [Detalle](R027 Acceso visitante)|Sin implementar        |       |             |             |       
 |R028a|Crear premios desde administrador [Detalle](R028a Crear premios)|Sin implementar|               |             |             | 
 |R028b|Seleccionar una obra del mes desde administrador [Detalle](R028b Seleccionar obra del mes) |Sin implementar|               |             |             | 
 |R028c|Marcar una obra como ganadora de una premio desde administrador [Detalle](R028c marcar obra como ganadora)|Sin implementar|               |             |             |   
@@ -28,5 +29,5 @@
 |R036c|Agregar atributo de lugares donde se ha exhicibido la obra [Detalle] (Atributo de exhibiciones a Obra)|Sin Emplementar  |               |             |             |       
 |R036d|Agregar atributo de precio a obra [Detalle] (Atributo de precio a Obra)|Sin Implementar  |               |             |             |       
 |R038a|Mejorar la presentación de las calificaciones[Detalle] (Mejorar la presentación de las calificaciones)|Sin Implementar |               |             |             |
-|R038b|Mejorar la presentación de comentarios de una obra [Detalle] (Mejorar la presentación de los comentarios de una obra)|Sin Implementar |               |             |             |       
-|R039| Redirección a vista de detalle de obra [Detalle](R039 Detalle de obra)|Sin implementar|               |             |             |       
+|R038b|Mejorar la presentación de comentarios de una obra [Detalle] (Mejorar la presentación de los comentarios de una obra)|Sin Implementar |   Elkin Muñoz            |             |             |       
+|R039| Redirección a vista de detalle de obra [Detalle](R039 Detalle de obra)|Sin implementar|     Elkin Muñoz          |             |             |       
