@@ -1,4 +1,4 @@
-1. **Plan de acción:**
+1. **Riesgos:**
 
     * Si no se hace una estimación correcta y no se registran los tiempos de los requerimientos entonces no se da una correcta planeación de desarrollos futuros.
     * Si Luis Carlos no cumple con sus labores de liderazgo y desarrollo del ciclo entonces se ven afectadas las estimaciones y resultado del grupo y del proyecto.
