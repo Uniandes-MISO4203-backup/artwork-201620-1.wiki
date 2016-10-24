@@ -20,20 +20,65 @@
 # Reflexión Individual
 ## Elkin Muñoz
 
-Como desarrollador y lider de planeación, considero que:
+Como desarrollador y lider de planeación, considero:
+
+**Aspectos positivos**
+* A.
+
+**Aspectos negativos**
+* B.
+
+**Aspectos a mejorar**
+* C.
 
 ## Sebastian Florez
 
-Como desarrollador y lider de calidad, considero que:
+Como desarrollador y lider de calidad, considero:
+
+**Aspectos positivos**
+* A.
+
+**Aspectos negativos**
+* B.
+
+**Aspectos a mejorar**
+* C.
 
 ## Juan Manuel
 
-Como desarrollador y lider de desarrollo, considero que:
+Como desarrollador y lider de desarrollo, considero:
+
+**Aspectos positivos**
+* A.
+
+**Aspectos negativos**
+* B.
+
+**Aspectos a mejorar**
+* C.
 
 ## Alejandro Quintero
 
-Como desarrollador y lider de , considero que:
+Como desarrollador y lider de , considero:
+
+**Aspectos positivos**
+* A.
+
+**Aspectos negativos**
+* B.
+
+**Aspectos a mejorar**
+* C.
 
 ## Luis Carlos
 
-Como desarrollador y lider de pruebas, considero que:
+Como desarrollador y lider de pruebas, considero:
+
+**Aspectos positivos**
+* A.
+
+**Aspectos negativos**
+* B.
+
+**Aspectos a mejorar**
+* C.
