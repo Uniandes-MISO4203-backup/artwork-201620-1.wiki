@@ -44,3 +44,10 @@
 ## Ciclo 4
 ### Inicio   
    * [Objetivos](Objetivos Ciclo 4)
+   * [Matriz de requerimientos](Matriz de requerimientos Ciclo 4)
+
+### Estrategia del proyecto
+   * [Riesgos](Riesgos Ciclo 4)
+
+### Retrospectiva
+   * [Conclusiones retrospectiva](Conclusiones ciclo 4)
