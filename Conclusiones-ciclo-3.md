@@ -18,3 +18,22 @@
 * Compromiso a la hora de realizar entregas según lo programado.
 
 # Reflexión Individual
+## Elkin Muñoz
+
+Como desarrollador y lider de planeación, considero que:
+
+## Sebastian Florez
+
+Como desarrollador y lider de calidad, considero que:
+
+## Juan Manuel
+
+Como desarrollador y lider de desarrollo, considero que:
+
+## Alejandro Quintero
+
+Como desarrollador y lider de , considero que:
+
+## Luis Carlos
+
+Como desarrollador y lider de pruebas, considero que:
