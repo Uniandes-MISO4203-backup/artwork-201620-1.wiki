@@ -23,15 +23,17 @@
 Como desarrollador y lider de planeación, considero:
 
 **Aspectos positivos**
-* La planeación semanal permitió 
-* El manejo de la rama individual para los ajustes en el cambio de interfaz, permitió
-* La trazabilidad de los requerimientos
+* La planeación semanal permitió llevar un mejor control de las actividades.
+* El manejo de la rama individual para los ajustes en el cambio de interfaz, permitió aislar los desarrollos realizados por los compañeros y mejorar el tiempo de entrega.
+* La trazabilidad de los requerimientos se realizó de forma eficaz por el equipo de trabajo.
 
 **Aspectos negativos**
-* B.
+* El tiempo de entrega definitivo nuevamente no se cumplió
 
 **Aspectos a mejorar**
-* C.
+* Mejorar la estimación de los riesgos y tratar de cumplir el plan de mitigación planteado.
+* Se debe crear ramas en el Git para cada requerimiento a implementar.
+* El registro de horas en el Teamwork debe realizarse en el momento de culminado los desarrollos.
 
 ## Sebastian Florez
 
