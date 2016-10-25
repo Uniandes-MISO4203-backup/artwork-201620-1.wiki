@@ -8,6 +8,11 @@
 
 ## Porcentaje de requerimientos completos implementados
 
-El número de requerimientos contemplados para el ciclo fueron 13, de los cuales se implementaron 11. así el porcentaje cubierto para este ciclo fue del 85%.
+|| Valor|
+|----|-----------|
+|Requerimientos contemplados|13|
+|Requerimientos implementados|11|
+|Porcentaje cubierto en el ciclo|85%|
+
 
 ## Cubrimiento de las pruebas
