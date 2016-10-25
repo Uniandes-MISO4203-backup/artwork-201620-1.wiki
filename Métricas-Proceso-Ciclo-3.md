@@ -2,10 +2,6 @@
 
 ## Análisis de valor ganado
 
-|| Front|Servicios  | Back | Pruebas |
-|----|-----------|--------|---------------|-------------|-------------|-------|
-|# de Lineas|1|2|3|4|
-
 ## Productividad del equipo
 
 ### Velocidad con las que se completan los objetivos
