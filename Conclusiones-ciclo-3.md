@@ -85,10 +85,12 @@ Como desarrollador y lider de Interfaz, considero:
 Como desarrollador y lider de pruebas, considero:
 
 **Aspectos positivos**
-* A.
+* De mi  parte hubo un mejor seguimiento a las actividades del grupo.
+* Fui más cumplido con las reuniones pactadas y participé de forma activaen las mismas.
 
 **Aspectos negativos**
-* B.
+* Se etregaron los desarrollos en un tiempo posterior al pactado.
 
 **Aspectos a mejorar**
-* C.
+* Adquirir más destrezas en el uso de los lenguajes de programación, frameworks, etc.
+* Asumir más liderazgo en la planeación y ejecución de tareas del grupo.
