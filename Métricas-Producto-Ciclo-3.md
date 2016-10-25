@@ -1,4 +1,4 @@
-# Métricas Producto Ciclo 3
+# Métricas del Producto para el Ciclo 3
 
 ## Lineas de código producidas
 
