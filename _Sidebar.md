@@ -39,6 +39,10 @@
    * [Compromisos líderes](Compromisos líderes)
    * [Lineamientos del proyecto](Lineamientos del proyecto)
 
+### Métricas
+   * [Producto](Métricas Producto Ciclo 3)
+   * [Proceso](Métricas Proceso Ciclo 3)
+
 ### Retrospectiva
    * [Conclusiones retrospectiva](Conclusiones ciclo 3)
 
