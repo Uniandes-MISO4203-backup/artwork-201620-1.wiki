@@ -83,8 +83,8 @@ Como desarrollador y lider de Interfaz, considero:
 
 
 **Aspectos a mejorar**
-* C. Agilizar las entregas para poder colaborar mas activamente
-* D. Revisar que los desarrollos no afecten otros módulos y que travis quede en verde
+* G. Agilizar las entregas para poder colaborar mas activamente
+* H. Revisar que los desarrollos no afecten otros módulos y que travis quede en verde
 
 ## Luis Carlos
 
