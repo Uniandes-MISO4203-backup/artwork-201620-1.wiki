@@ -1,21 +1,21 @@
 # Reflexión Grupal
 **Aspectos positivos**
-* Se logró afianzar el conocimiento y uso de las tecnologías del proyecto.
-* Conocimiento de la arquitectura al 85% (percepción del grupo) --> Avance de curva de aprendizaje.
-* Superación de dificultades en Frontend.
-* Disposición del equipo.
-* Colaboración y paciencia del equipo.
-* Autogestión grupal.
-* Luis Carlos, ha mejorado en terminos de participación.
-* Uso de versionamiento para el desarrollo de los requerimientos.
+* Se logró el objetivo de mejorar la interfaz gráfica del producto.
+* Luis Carlos estuvo más activo.
+* Durante el ciclo se presentaron inconvenientes de indisponibilidad por temas medicos y/o personales para algunos miembros del equipo, lo cual no paralizo las tareas a realizar y el trabajo en equipo.
+* La definición de los requerimientos de forma semanal, permitió llevar un mejor avance las actividades y el alcance del ciclo completo.
+* El seguimiento del registro de tiempos en Teamwork se hizo de forma más efectiva.
+* Mejoramiento en métricas de calidad.
 
 **Aspectos negativos**
-* Se propuso como meta una entrega definitva para el domingo 18 de septiembre de 2016 de los requerimientos, pero no se cumplio.
+* Se propuso como meta una entrega definitva para el domingo 24 de octubre de 2016 de los requerimientos, pero no se cumplio.
 
 **Aspectos a mejorar**
-* Dar formato del código.
-* Mas activos en el seguimiento de las herramientas: SonarQube, Travis, Git y Teamwork.
+* Retroalimentar los aportes entregados por los compañeros. 
+* Mas activos en el seguimiento de las herramientas: SonarQube, Travis y Git.
 * Compromiso a la hora de realizar entregas según lo programado.
+* Estar pendientes en el impacto de los desarrollos.
+* Siempre crear ramas en Git para cualquier requerimiento, por sencillo que sea. 
 
 # Reflexión Individual
 ## Elkin Muñoz
@@ -59,7 +59,7 @@ Como desarrollador y lider de desarrollo, considero:
 
 ## Alejandro Quintero
 
-Como desarrollador y lider de , considero:
+Como desarrollador y lider de Interfaz, considero:
 
 **Aspectos positivos**
 * A.
