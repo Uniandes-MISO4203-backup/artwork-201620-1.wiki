@@ -28,11 +28,10 @@ Como desarrollador y lider de planeación, considero:
 * La trazabilidad de los requerimientos se realizó de forma eficaz por el equipo de trabajo.
 
 **Aspectos negativos**
-* El tiempo de entrega definitivo nuevamente no se cumplió
+* No se tenía un plan de contingencia para un percanse de salud que se me presentó
 
 **Aspectos a mejorar**
 * Mejorar la estimación de los riesgos y tratar de cumplir el plan de mitigación planteado.
-* Se debe crear ramas en el Git para cada requerimiento a implementar.
 * El registro de horas en el Teamwork debe realizarse en el momento de culminado los desarrollos.
 
 ## Sebastian Florez
@@ -56,35 +55,35 @@ Como desarrollador y lider de calidad, considero:
 Como desarrollador y lider de desarrollo, considero:
 
 **Aspectos positivos**
-* A. Hice un seguimiento mayor de las actividades en teamwork.
-* B. Apoye al equipo en las dudas que tuvieron respecto al proceso de desarrollo. 
-* C. Desarrollé material para facilitar el conocimiento de los procesos de desarrollo.
+* Hice un seguimiento mayor de las actividades en teamwork.
+* Apoye al equipo en las dudas que tuvieron respecto al proceso de desarrollo. 
+* Desarrollé material para facilitar el conocimiento de los procesos de desarrollo.
 
 **Aspectos negativos**
-* D. No tuve un plan de contingencia en caso de presentarse un imprevisto de salud.
+* No tuve un plan de contingencia en caso de presentarse un imprevisto de salud.
 
 **Aspectos a mejorar**
-* E. Presentar los desarrollos más rapidamente.
-* F. Estar más atento de las ayudas que solicitan los compañeros en el chat del grupo.
+* Presentar los desarrollos más rapidamente.
+* Estar más atento de las ayudas que solicitan los compañeros en el chat del grupo.
 
 ## Alejandro Quintero
 
 Como desarrollador y lider de Interfaz, considero:
 
 **Aspectos positivos**
-* A. Se logro dar cambiar el aspecto del sitio 
-* B. Se entendió el nuevo flujo de navegación 
-* C. Se llego a un consenso en cuanto a diseño y colores
-* D. se entendieron las implicaciones que tienen los cambios en el front end en el resto de la aplicación
+* Se logro dar cambiar el aspecto del sitio 
+* Se entendió el nuevo flujo de navegación 
+* Se llego a un consenso en cuanto a diseño y colores
+* se entendieron las implicaciones que tienen los cambios en el front end en el resto de la aplicación
 
 **Aspectos negativos**
-* E. No pude dedicarle mas tiempo a los desarrollos
-* F. Como líder de interfaz debí participar mas activamente en conjunto con el grupo para las decisiones de diseño 
+* No pude dedicarle mas tiempo a los desarrollos
+* Como líder de interfaz debí participar mas activamente en conjunto con el grupo para las decisiones de diseño 
 
 
 **Aspectos a mejorar**
-* G. Agilizar las entregas para poder colaborar mas activamente
-* H. Revisar que los desarrollos no afecten otros módulos y que travis quede en verde
+* Agilizar las entregas para poder colaborar mas activamente
+* Revisar que los desarrollos no afecten otros módulos y que travis quede en verde
 
 ## Luis Carlos
 
