@@ -2,6 +2,15 @@
 
 ## Análisis de valor ganado
 
+![Valor Ganado Ciclo 3](https://drive.google.com/uc?export=view&id=0B2ryeBabRUz-Mm50ZEVEOHJJZG8)
+
+|Ciclo| valor planeado acumulado| valor ganado acumulado
+|----|-----------|-----|
+|1|28,39506173|13,99176955|
+|2|54,32098765|25,92592593|
+|3|83,95061728|52,51028807|
+|4|100|56,21399177|
+
 ## Productividad del equipo
 
 ### Velocidad con las que se completan los objetivos
