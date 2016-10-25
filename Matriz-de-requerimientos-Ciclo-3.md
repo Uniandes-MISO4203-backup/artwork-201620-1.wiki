@@ -15,3 +15,4 @@
 |R038a|Mejorar la presentación de las calificaciones[Detalle] (Mejorar la presentación de las calificaciones)|Implementado | Elkin Muñoz              |             |              |10/24/2016
 |R038b|Mejorar la presentación de comentarios de una obra [Detalle] (Mejorar la presentación de los comentarios de una obra)|Implementado |   Elkin Muñoz            |             |             |    10/24/2016    
 |R039| Redirección a vista de detalle de obra [Detalle](R039 Detalle de obra)|Implementado|     Elkin Muñoz          |             |              |       10/24/2016
+|R042| Mejorar visualización del carrito [Detalle](R042 Mejorar visualización del carrito)|Implementado|     Juan Manuel          |             |              |       10/24/2016
