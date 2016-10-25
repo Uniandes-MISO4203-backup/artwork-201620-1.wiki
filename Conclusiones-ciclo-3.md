@@ -23,7 +23,9 @@
 Como desarrollador y lider de planeación, considero:
 
 **Aspectos positivos**
-* A.
+* La planeación semanal permitió 
+* El manejo de la rama individual para los ajustes en el cambio de interfaz, permitió
+* La trazabilidad de los requerimientos
 
 **Aspectos negativos**
 * B.
