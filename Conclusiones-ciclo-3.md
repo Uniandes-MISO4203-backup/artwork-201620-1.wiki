@@ -56,13 +56,16 @@ Como desarrollador y lider de calidad, considero:
 Como desarrollador y lider de desarrollo, considero:
 
 **Aspectos positivos**
-* A.
+* A. Hice un seguimiento mayor de las actividades en teamwork.
+* B. Apoye al equipo en las dudas que tuvieron respecto al proceso de desarrollo. 
+* C. Desarrollé material para facilitar el conocimiento de los procesos de desarrollo.
 
 **Aspectos negativos**
-* B.
+* D. No tuve un plan de contingencia en caso de presentarse un imprevisto de salud.
 
 **Aspectos a mejorar**
-* C.
+* E. Presentar los desarrollos más rapidamente.
+* F. Estar más atento de las ayudas que solicitan los compañeros en el chat del grupo.
 
 ## Alejandro Quintero
 
