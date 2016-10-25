@@ -72,13 +72,19 @@ Como desarrollador y lider de desarrollo, considero:
 Como desarrollador y lider de Interfaz, considero:
 
 **Aspectos positivos**
-* A.
+* A. Se logro dar cambiar el aspecto del sitio 
+* B. Se entendió el nuevo flujo de navegación 
+* C. Se llego a un consenso en cuanto a diseño y colores
+* D. se entendieron las implicaciones que tienen los cambios en el front end en el resto de la aplicación
 
 **Aspectos negativos**
-* B.
+* E. No pude dedicarle mas tiempo a los desarrollos
+* F. Como líder de interfaz debí participar mas activamente en conjunto con el grupo para las decisiones de diseño 
+
 
 **Aspectos a mejorar**
-* C.
+* C. Agilizar las entregas para poder colaborar mas activamente
+* D. Revisar que los desarrollos no afecten otros módulos y que travis quede en verde
 
 ## Luis Carlos
 
