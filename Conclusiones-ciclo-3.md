@@ -40,13 +40,16 @@ Como desarrollador y lider de planeación, considero:
 Como desarrollador y lider de calidad, considero:
 
 **Aspectos positivos**
-* A.
+* Se cumplió con la totalidad de los desarrollos
+* El seguimiento de travis y sonar permitió que se garantizara la calidad de la solución.
+* Estuve pendiente todo el tiempo para colaborar con las dificultades y necesidades que el equipo presentaba.
 
 **Aspectos negativos**
-* B.
+* N/A
 
 **Aspectos a mejorar**
-* C.
+* La definición de actividades puede ser más granular y precisa.
+* Se puede mejorar en el proceso de seguimiento de desarrollos de los demás.
 
 ## Juan Manuel
 
