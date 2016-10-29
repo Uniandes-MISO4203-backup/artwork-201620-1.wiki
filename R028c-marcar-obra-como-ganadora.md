@@ -1,6 +1,6 @@
 |  | |
 |----------------------|--------------------|
-|Id caso de uso:| R028c 
+|Id caso de uso:| R028b 
 |Nombre caso de uso:| Marcar una obra como ganadora desde administrador
 |Autor: | InnoVart 
 |Actor:| Administrador
