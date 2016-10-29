@@ -9,6 +9,7 @@
 |R029a| Cuando el usuario visita su perfil ve información de su dirección para envio [Detalle](R029a ver dirección de domicilio) |Sin implementar       |   Luis Carlos            |             |           |10/24/2016   
 |R029b| Cuando el usuario visita su perfil ve información de su dirección de facturación[Detalle](R029a ver dirección de facturación) |Sin implementar       |   Luis Carlos            |             |            |10/24/2016 
 |R030|Crear datos iniciales de prueba [Detalle](R030 Crear datos iniciales de prueba)|Implementado        |       Juan Manuel        |             |              |     10/24/2016  
+|R032b|Ver las calificaciones de una obra de arte en su detalle [Detalle](R032b Ver las calificaciones de una obra en su detalle)|Implementado               |   Juan Manuel          |             |  10/24/2016
 |R034a|Ver lista de deseos [Detalle](R034A Ver lista deseos)|Implementado|  Sebastian Florez             |              |         |       10/24/2016
 |R034b|Item en lista de deseos [Detalle](R034B Item lista deseos)|Implementado| Sebastian Florez             |             |      |10/24/2016
 |R035|Banner aplicación [Detalle](R035 Banner aplicacion)|Implementado| Sebastian Florez              |             |           |       10/24/2016
