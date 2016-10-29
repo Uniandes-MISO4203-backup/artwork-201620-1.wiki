@@ -1,6 +1,6 @@
 |  | |
 |----------------------|--------------------|
-|Id caso de uso:| R028e 
+|Id caso de uso:| R028c
 |Nombre caso de uso:| Mostrar obras premiadas, ultimas adquiridas y obra del mes en artwork
 |Autor: | InnoVart 
 |Actor:| Visitante, Artist, Client, Administrator
