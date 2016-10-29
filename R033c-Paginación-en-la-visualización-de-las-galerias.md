@@ -1,6 +1,6 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R033c |
+|Id caso de uso:| R033 |
 |Nombre caso de uso:| Paginación en la visualización de las galerias|
 |Autor: | InnoVart |
 |Actor:| Cualquiera|
