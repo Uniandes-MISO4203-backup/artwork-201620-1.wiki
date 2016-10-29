@@ -7,7 +7,6 @@
 |R029b| Cuando el usuario visita su perfil ve información de su dirección de facturación[Detalle](R029a ver dirección de facturación) |Sin implementar       |   Luis Carlos            |             |             |
 |R032a|Asociar imágenes adicionales de una obra de arte [Detalle](R032a Asociar imágenes adicionales de una obra de arte)|Sin implementar               |  No asignado           |             | 
 |R032c|Ver la categoría de una obra de arte en su detalle [Detalle](R032c Ver la categoría de una obra en su detalle)|Sin implementar               | No asignado            |             |       
-|R033a|ver menu de acciones para artworks en vista artista [Detalle](R033a menu de acciones para artworks en vista artista)|sin implementar        |  No asignado             |             |             |  
 |R033b|editar visibilidad de artwork [Detalle](R033b visibilidad de artwork)|sin implementar        |  No asignado             |             |             |  
 |R033c|Paginación en la visualización de las galerias [Detalle](R033c Paginación en la visualización de las galerias)|sin implementar        |  No asignado             |             |             |  
 |R036a|Agregar atributo de categoria a obra [Detalle] (Atributo de Categoria a Obra)|Sin Implementar        |  No asignado             |             |             |       
