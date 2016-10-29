@@ -5,9 +5,7 @@
 |R028e|Mostrar obras premiadas en artwork [Detalle](R028e Mostrar obras destacadas)|Sin implementar| No asignado              |             |             | 
 |R029a| Cuando el usuario visita su perfil ve información de su dirección para envio [Detalle](R029a ver dirección de domicilio) |Sin implementar       |   Luis Carlos            |             |             |
 |R029b| Cuando el usuario visita su perfil ve información de su dirección de facturación[Detalle](R029a ver dirección de facturación) |Sin implementar       |   Luis Carlos            |             |             |
-|R031| Compra de obra desde artwork [Detalle](R031 Comprar desde artwork)|Sin implementar|  No asignado             |             |             |       
 |R032a|Asociar imágenes adicionales de una obra de arte [Detalle](R032a Asociar imágenes adicionales de una obra de arte)|Sin implementar               |  No asignado           |             | 
-|R032b|Ver las calificaciones de una obra de arte en su detalle [Detalle](R032b Ver las calificaciones de una obra en su detalle)|Sin implementar               |   No asignado          |             | 
 |R032c|Ver la categoría de una obra de arte en su detalle [Detalle](R032c Ver la categoría de una obra en su detalle)|Sin implementar               | No asignado            |             |       
 |R033a|ver menu de acciones para artworks en vista artista [Detalle](R033a menu de acciones para artworks en vista artista)|sin implementar        |  No asignado             |             |             |  
 |R033b|editar visibilidad de artwork [Detalle](R033b visibilidad de artwork)|sin implementar        |  No asignado             |             |             |  
