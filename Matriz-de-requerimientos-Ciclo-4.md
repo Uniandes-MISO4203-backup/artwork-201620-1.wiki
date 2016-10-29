@@ -8,6 +8,4 @@
 |R032a|Asociar imágenes adicionales de una obra de arte [Detalle](R032a Asociar imágenes adicionales de una obra de arte)|Sin implementar               |  No asignado           |             | 
 |R032c|Ver la categoría de una obra de arte en su detalle [Detalle](R032c Ver la categoría de una obra en su detalle)|Sin implementar               | No asignado            |             |       
 |R033b|editar visibilidad de artwork [Detalle](R033b visibilidad de artwork)|sin implementar        |  No asignado             |             |             |  
-|R033c|Paginación en la visualización de las galerias [Detalle](R033c Paginación en la visualización de las galerias)|sin implementar        |  No asignado             |             |             |  
-|R036a|Agregar atributo de categoria a obra [Detalle] (Atributo de Categoria a Obra)|Sin Implementar        |  No asignado             |             |             |       
-|R036b|Agregar atributo de lista de premios a obra [Detalle] (Atributo de premio a Obra)|Sin Implementar  |  No asignado             |             |             |                
+|R033c|Paginación en la visualización de las galerias [Detalle](R033c Paginación en la visualización de las galerias)|sin implementar        |  No asignado             |             |             |             
