@@ -8,7 +8,7 @@
 |R032a|Asociar imágenes adicionales de una obra de arte [Detalle](R032a Asociar imágenes adicionales de una obra de arte)|Sin implementar               |  No asignado           |             | 
 |R032b|Ver la categoría de una obra de arte en su detalle [Detalle](R032c Ver la categoría de una obra en su detalle)|Sin implementar               | No asignado            |             |       
 |R033|Paginación en la visualización de las galerias [Detalle](R033c Paginación en la visualización de las galerias)|sin implementar        |  No asignado             |             |             |      
-|R034a|Administración de obras del artista [Detalle](R034a Agregar una obra de arte)|sin implementar        |  No asignado             |             |             |  
-|R034b|Administración de obras del artista [Detalle](R034b Editar una obra de arte)|sin implementar        |  No asignado             |             |             |  
-|R034c|Administración de obras del artista [Detalle](R034c Ver galería de las obras de arte del artista)|sin implementar        |  No asignado             |             |             |  
-|R034d|Administración de obras del artista [Detalle](R034d Borrar una obra de arte)|sin implementar        |  No asignado             |             |             |         
+|R034a|Administración de obras del artista - Agregar una obra de arte[Detalle](R034a Agregar una obra de arte)|sin implementar        |  No asignado             |             |             |  
+|R034b|Administración de obras del artista - Editar una obra de arte[Detalle](R034b Editar una obra de arte)|sin implementar        |  No asignado             |             |             |  
+|R034c|Administración de obras del artista - Ver galería de las obras de arte del artista[Detalle](R034c Ver galería de las obras de arte del artista)|sin implementar        |  No asignado             |             |             |  
+|R034d|Administración de obras del artista - Borrar una obra de arte[Detalle](R034d Borrar una obra de arte)|sin implementar        |  No asignado             |             |             |         
