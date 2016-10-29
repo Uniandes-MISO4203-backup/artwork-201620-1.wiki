@@ -10,5 +10,4 @@
 |R033b|editar visibilidad de artwork [Detalle](R033b visibilidad de artwork)|sin implementar        |  No asignado             |             |             |  
 |R033c|Paginación en la visualización de las galerias [Detalle](R033c Paginación en la visualización de las galerias)|sin implementar        |  No asignado             |             |             |  
 |R036a|Agregar atributo de categoria a obra [Detalle] (Atributo de Categoria a Obra)|Sin Implementar        |  No asignado             |             |             |       
-|R036b|Agregar atributo de lista de premios a obra [Detalle] (Atributo de premio a Obra)|Sin Implementar  |  No asignado             |             |             |       
-|R036c|Agregar atributo de lugares donde se ha exhicibido la obra [Detalle] (Atributo de exhibiciones a Obra)|Sin Emplementar  | No asignado              |             |             |            
+|R036b|Agregar atributo de lista de premios a obra [Detalle] (Atributo de premio a Obra)|Sin Implementar  |  No asignado             |             |             |                
