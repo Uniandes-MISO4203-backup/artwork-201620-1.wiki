@@ -8,8 +8,8 @@
 |R032a|Asociar imágenes adicionales de una obra de arte [Detalle](R032a Asociar imágenes adicionales de una obra de arte)|Sin implementar               |  No asignado           |             | 
 |R032b|Ver la categoría de una obra de arte en su detalle [Detalle](R032c Ver la categoría de una obra en su detalle)|Sin implementar               | No asignado            |             |       
 |R033|Paginación en la visualización de las galerias [Detalle](R033c Paginación en la visualización de las galerias)|sin implementar        |  No asignado             |             |             |      
-|R034a|Asociar un artwork a lista de deseos[Detalle](R034a Asociar un artwork a lista de deseos)|sin implementar        |  No asignado             |             |             |  
-|R034b|Eliminar un artwork de lista de deseos[Detalle](R034b Eliminar un artwork de lista de deseos)|sin implementar        |  No asignado             |             |             |  
+|R034c|Asociar un artwork a lista de deseos[Detalle](R034c Asociar un artwork a lista de deseos)|sin implementar        |  No asignado             |             |             |  
+|R034d|Eliminar un artwork de lista de deseos[Detalle](R034d Eliminar un artwork de lista de deseos)|sin implementar        |  No asignado             |             |             |  
 |R035a|Administración de obras del artista - Agregar una obra de arte[Detalle](R035a Agregar una obra de arte)|sin implementar        |  No asignado             |             |             |  
 |R035b|Administración de obras del artista - Editar una obra de arte[Detalle](R035b Editar una obra de arte)|sin implementar        |  No asignado             |             |             |  
 |R035c|Administración de obras del artista - Ver galería de las obras de arte del artista[Detalle](R035c Ver galería de las obras de arte del artista)|sin implementar        |  No asignado             |             |             |  
