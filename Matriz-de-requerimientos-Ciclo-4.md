@@ -10,7 +10,7 @@
 |R033|Paginación en la visualización de las galerias [Detalle](R033c Paginación en la visualización de las galerias)|sin implementar        |  No asignado             |             |             |      
 |R034c|Asociar un artwork a lista de deseos[Detalle](R034c Asociar un artwork a lista de deseos)|sin implementar        |  No asignado             |             |             |  
 |R034d|Eliminar un artwork de lista de deseos[Detalle](R034d Eliminar un artwork de lista de deseos)|sin implementar        |  No asignado             |             |             |  
-|R035a|Administración de obras del artista - Agregar una obra de arte[Detalle](R035a Agregar una obra de arte)|sin implementar        |  No asignado             |             |             |  
-|R035b|Administración de obras del artista - Editar una obra de arte[Detalle](R035b Editar una obra de arte)|sin implementar        |  No asignado             |             |             |  
-|R035c|Administración de obras del artista - Ver galería de las obras de arte del artista[Detalle](R035c Ver galería de las obras de arte del artista)|sin implementar        |  No asignado             |             |             |  
-|R035d|Administración de obras del artista - Borrar una obra de arte[Detalle](R035d Borrar una obra de arte)|sin implementar        |  No asignado             |             |             |         
+|R036a|Administración de obras del artista - Agregar una obra de arte[Detalle](R036a Agregar una obra de arte)|sin implementar        |  No asignado             |             |             |  
+|R036b|Administración de obras del artista - Editar una obra de arte[Detalle](R036b Editar una obra de arte)|sin implementar        |  No asignado             |             |             |  
+|R036c|Administración de obras del artista - Ver galería de las obras de arte del artista[Detalle](R036c Ver galería de las obras de arte del artista)|sin implementar        |  No asignado             |             |             |  
+|R036d|Administración de obras del artista - Borrar una obra de arte[Detalle](R036d Borrar una obra de arte)|sin implementar        |  No asignado             |             |             |         
