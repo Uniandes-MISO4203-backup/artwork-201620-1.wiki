@@ -20,4 +20,4 @@
 * Asignación de tareas sin tener en cuenta la velocidad del equipo.
 
 **Less of**
-* 
+* Indiferencia a las consultas realizadas en los medios de comunicación del equipo.
