@@ -9,3 +9,6 @@
 
 **Stop doing**
 * Retroalimentar los aportes entregados por los compañeros. 
+
+**Less of**
+* Retroalimentar los aportes entregados por los compañeros. 
