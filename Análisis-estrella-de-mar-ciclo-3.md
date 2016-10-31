@@ -10,7 +10,7 @@
 * Manejo de ramas en Git por funcionalidad.
 
 **Start doing**
-* Revisar SonarQube más frecuentemente, con el fin de realizar merge a master de forma frecuente e ir mitigando errores de calidad.
+* Revisar SonarQube habitualmente, con el fin de realizar merge a master de forma frecuente e ir mitigando errores de calidad.
 * Evaluación de pares, con el fin de revisar el correcto funcionamiento de los requerimientos y cumplimiento de lineamientos de calidad.
 * Estimar tiempos para calidad.
 
