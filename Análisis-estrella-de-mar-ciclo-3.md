@@ -5,7 +5,7 @@
 
 **More of**
 * Mayor colaboración en equipo.
-* Gestión de los lideres.
+* Gestión de los lideres, mediante el compromiso individual de la realización de sus actividades y en las reuniones de seguimiento asignar un espacio para comentar lo realizado por cada uno.
 * Seguimiento de tareas en el teamwork.
 * Manejo de ramas en Git por funcionalidad.
 
