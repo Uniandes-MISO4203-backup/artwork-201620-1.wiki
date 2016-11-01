@@ -3,6 +3,7 @@
 |R028a|Crear premios desde administrador [Detalle](R028a Crear premios)|Sin implementar| Alejandro Quintero             |             |             | 
 |R028b|Marcar una obra como ganadora de una premio desde administrador [Detalle](R028c marcar obra como ganadora)|Sin implementar|   Alejandro Quintero            |             |             |   
 |R028c|Mostrar obras premiadas en artwork [Detalle](R028e Mostrar obras destacadas)|Sin implementar| Alejandro Quintero              |             |             | 
+|R028d|Editar Premio  [Detalle](R028d Editar Premio)|Sin implementar| Luis Carlos Díaz|             |             | 
 |R029a| Cuando el usuario visita su perfil ve información de su dirección para envio [Detalle](R029a ver dirección de domicilio) |Sin implementar       |   Luis Carlos            |             |             |
 |R029b| Cuando el usuario visita su perfil ve información de su dirección de facturación[Detalle](R029a ver dirección de facturación) |Sin implementar       |   Luis Carlos            |             |             |
 |R032a|Asociar imágenes adicionales de una obra de arte [Detalle](R032a Asociar imágenes adicionales de una obra de arte)|Sin implementar               |  Sebastian Florez           |             | 
