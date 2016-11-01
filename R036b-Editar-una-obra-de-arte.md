@@ -8,10 +8,10 @@
  |
 |Precondición: |El usuario debe autenticarse, tener el rol de artista y tener por lo menos una obra de arte en su catálogo. |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación usando caso de uso de R001 |
-|                        | 2. Mis obras de arte |
-|                        | 3. El usuario selecciona la opción agregar una obra de arte|
-|                        | 4. Se despliega un formulario para ingresar la obra de arte.|
-|                        | 5. El usuario ingresa la información de la obra de arte a ingresar|
+|                        | 2. El usuario entra a la opción "Mis obras de arte" |
+|                        | 3. El usuario selecciona la opción editar (desplegado como ícono)|
+|                        | 4. Se despliega un formulario con la información correspondiente a la obra de arte seleccionada en el paso anterior.|
+|                        | 5. El usuario edita la información de la obra de arte seleccionada|
 |                        | 6. El usuario selecciona la opción guardar.|
-|Postcondición:|  La obra de arte se añade en la base de datos. |
+|Postcondición:|  Los cambios de la obra de arte se añaden en la base de datos. |
 |Caminos de excepción: | Si el usuario no ingresa los campos obligatorios el sistema no permite guardar la obra de arte.|
