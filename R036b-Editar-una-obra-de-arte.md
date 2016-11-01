@@ -1,6 +1,6 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R036a |
+|Id caso de uso:| R036b |
 |Nombre caso de uso:| Editar una obra de arte |
 |Autor: | InnoVart |
 |Actor:| Artista|
