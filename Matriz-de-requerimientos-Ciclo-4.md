@@ -11,7 +11,7 @@
 |R029e| Cuando el usuario visita su perfil ve información de sexo[Detalle](R029e ver Gender) |Sin implementar       |   Luis Carlos            |             |             |
 |R032a|Asociar imágenes adicionales de una obra de arte [Detalle](R032a Asociar imágenes adicionales de una obra de arte)|Sin implementar               |  Sebastian Florez           |             | 
 |R032c|Ver la categoría de una obra de arte en su detalle [Detalle](R032c Ver la categoría de una obra en su detalle)|Sin implementar               | Sebastian Florez            |             |       
-|R033|Paginación en la visualización de las galerias [Detalle](R033c Paginación en la visualización de las galerias)|sin implementar        |  Elkin Muñoz             |             |             |      
+|R033|Paginacion en Gallery, Comments , Whishlist y Compras [Detalle](R033c Paginación en la visualización de las galerias)|sin implementar        |  Elkin Muñoz             |             |             |      
 |R034c|Asociar un artwork a lista de deseos[Detalle](R034c Asociar un artwork a lista de deseos)|sin implementar        |  Elkin Muñoz             |             |             |  
 |R034d|Eliminar un artwork de lista de deseos[Detalle](R034d Eliminar un artwork de lista de deseos)|sin implementar        |  Elkin Muñoz             |             |             |  
 |R036a|Administración de obras del artista - Agregar una obra de arte[Detalle](R036a Agregar una obra de arte)|sin implementar        |  Sebastian Florez             |             |             |  
