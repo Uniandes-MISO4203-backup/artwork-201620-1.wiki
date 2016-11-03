@@ -2,9 +2,9 @@
 
 * Mejorar la calidad del proyecto 
     * Disminuir de la deuda técnica a partir de la eliminación de todos los issues bloquenates, major, criticos    
-    * Mejorar en un 80% el cubrimiento de pruebas, en persistencia y servicios.
+    * Mejorar el cubrimiento de pruebas, en persistencia lógica y servicios al menos en un 80%.
   
-* Mejorar la gestion del equipo
+* Mejorar la gestión del equipo
     * Que la diferencia entre lo planeado y lo ejecutado sea menor al 10% 
     * El 100% de tareas se encuentren realizadas en Teamwork.
     * Desarrollar al menos el 80% de los requerimientos solicitados por el cliente.
