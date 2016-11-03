@@ -5,7 +5,7 @@
 * Mejorar la gestión del equipo
     * La diferencia entre lo planeado y lo ejecutado es menor al 15% 
     * El 100% de tareas se encuentran finalizadas en Teamwork.
-    * Desarrollar al menos el 80% de los requerimientos solicitados por el cliente.
+    * Desarrollar al menos el 90% de los requerimientos solicitados por el cliente.
 
 * Mejorar satisfacción del cliente  
     * Hacer una validación semanal con el cliente del estado del proyecto.
