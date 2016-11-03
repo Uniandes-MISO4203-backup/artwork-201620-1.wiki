@@ -1,8 +1,8 @@
 # Objetivos Ciclo 4
 
 * Mejorar la calidad del proyecto 
-    * Disminuir de la deuda técnica a partir de la eliminación de todos los issues bloquenates, major, criticos    
-    * Mejorar el cubrimiento de pruebas, en persistencia lógica y servicios al menos en un 80%.
+    * Disminuir de la deuda técnica a partir de la eliminación de todos los issues bloqueantes, major y críticos.    
+    * Mejorar el cubrimiento de pruebas, a partir del cumplimiento de un mínimo un 80% en las pruebas de persistencia, lógica y servicios.
   
 * Mejorar la gestión del equipo
     * Que la diferencia entre lo planeado y lo ejecutado sea menor al 10% 
