@@ -3,8 +3,8 @@
     * Mejorar el cubrimiento de pruebas, a partir del cumplimiento de un mínimo un 80% en las pruebas de persistencia, lógica y servicios.
   
 * Mejorar la gestión del equipo
-    * Que la diferencia entre lo planeado y lo ejecutado sea menor al 10% 
-    * El 100% de tareas se encuentren realizadas en Teamwork.
+    * La diferencia entre lo planeado y lo ejecutado sea menor al 15% 
+    * El 100% de tareas se encuentran finalizadas en Teamwork.
     * Desarrollar al menos el 80% de los requerimientos solicitados por el cliente.
 
 * Mejorar satisfacción del cliente  
