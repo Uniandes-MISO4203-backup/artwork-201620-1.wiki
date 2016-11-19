@@ -1,0 +1,29 @@
+**Keep doing**
+* Reuniones frecuentes.
+* Registro de horas por tarea.
+* División de requerimientos en tareas granulares y semanalmente.
+* Revisión de pares.
+* Desarrollo por hitos.
+* Manejo de ramas en Git por funcionalidad.
+
+**More of**
+* Mayor colaboración en equipo.
+* Gestión de los lideres, mediante el compromiso individual de la realización de sus actividades y en las reuniones de seguimiento asignar un espacio para comentar lo realizado por cada uno.
+* Seguimiento de tareas en el teamwork.
+* Estimar tiempos para calidad.
+* Asignar etiquetas a las tareas del teamwork
+
+**Start doing**
+* Revisar SonarQube habitualmente, con el fin de realizar merge a master de forma frecuente e ir mitigando errores de calidad.
+* Revisar Travis continuamente a medida que se carguen desarrollos en el proyecto de Git.
+* Complementar la lista de chequeo con lineamientos de estructura del código.
+* El lider de planeación recordará semanalmente la finalización de las tareas en el teamwork para llevar correctamente el registro de cada actividad.
+* Realizar más mocks para aquellos requerimientos que afecten el atributo de calidad de la usabilidad.
+
+**Stop doing**
+* Dejar tareas sin completar en el Teamwork.
+* Descuidar el atributo de calidad de usabilidad en algunos requerimientos de la aplicación.
+
+**Less of**
+* No participar en los desarrollos y actividades por uno de los integrantes del equipo.
+* Descuidar la calidad en los desarrollos realizados.
