@@ -8,7 +8,7 @@
 
 ### Velocidad del equipo
 
-La productividad del equipo se midió usando la siguiente formula:
+La Velocidad del equipo se midió usando la siguiente formula:
 
 Velocidad = total de puntos funcionales/total de horas de implementación de puntos funcionales
 
