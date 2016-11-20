@@ -41,11 +41,11 @@ Para el ciclo 4 se tuvieron en cuenta los requerimientos:
 
 |Requerimiento| Puntos funcionales | 
 |----|-----------|
-R028  Obras premiadas 12
-R029 Información del usuario	6
-R033 Mejorar la visualización de la obra	3
-R034 lista de deseos - Asociar y desasociar artwork 6
-R036 Administración de obras del artista 12
+|R028  Obras premiadas| 12|
+|R029 Información del usuario|	6|
+|R033 Mejorar la visualización de la obra|	3|
+|R034 lista de deseos - Asociar y desasociar artwork| 6|
+|R036 Administración de obras del artista| 12|
 
 **Total de puntos funcionales para el ciclo 4 = 39 pf**
 
