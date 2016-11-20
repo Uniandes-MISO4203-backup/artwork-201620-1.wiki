@@ -10,9 +10,9 @@
 
 || Valor|
 |----|-----------|
-|Requerimientos contemplados|13|
-|Requerimientos implementados|11|
-|Porcentaje cubierto en el ciclo|85%|
+|Requerimientos contemplados|7|
+|Requerimientos implementados|6|
+|Porcentaje cubierto en el ciclo|85,71%|
 
 
 ## Cubrimiento de las pruebas
