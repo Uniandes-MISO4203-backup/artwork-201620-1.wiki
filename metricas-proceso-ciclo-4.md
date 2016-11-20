@@ -41,3 +41,21 @@ Capacidad de puntos funcionales por ciclo = Horas disponibles para el ciclo * Ve
 |0,6285|8|2|5|80|
 
 **Capacidad de puntos funcionales por ciclo = 50,28 pf**
+
+### Requerimientos para el ciclo 4
+
+Para el ciclo 4 se tuvieron en cuenta los requerimientos:
+
+|Requerimiento| Puntos funcionales | 
+|----|-----------|
+R028  Obras premiadas 12
+R029 Información del usuario	6
+R033 Mejorar la visualización de la obra	3
+R034 lista de deseos - Asociar y desasociar artwork 6
+R036 Administración de obras del artista 12
+
+**Total de puntos funcionales para el ciclo 4 = 39 pf**
+
+Se concluye así, que para el ciclo 4 el equipo es capaz de realizar los requerimientos planteados por el cliente, viéndose evidenciado esto en la cobertura de los desarrollos*.
+
+* Uno de los desarrolladores no participo en la realización de sus requerimientos, por lo que no se cumplió al 100% según lo pactado.
