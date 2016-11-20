@@ -58,4 +58,4 @@ R036 Administración de obras del artista 12
 
 Se concluye así, que para el ciclo 4 el equipo es capaz de realizar los requerimientos planteados por el cliente, viéndose evidenciado esto en la cobertura de los desarrollos*.
 
-* Uno de los desarrolladores no participo en la realización de sus requerimientos, por lo que no se cumplió al 100% según lo pactado.
+*Uno de los desarrolladores no participo en la realización de sus requerimientos, por lo que no se cumplió al 100% según lo pactado.
