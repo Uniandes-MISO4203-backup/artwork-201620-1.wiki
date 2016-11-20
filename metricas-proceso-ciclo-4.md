@@ -10,7 +10,7 @@
 
 La Velocidad del equipo se midió usando la siguiente formula:
 
-Velocidad = total de puntos funcionales/total de horas de implementación de puntos funcionales
+Velocidad = total de puntos funcionales/total de horas invertidas para la implementación de puntos funcionales
 
 |Ciclo| Horas de desarrollo invertidas| Puntos funcionales|
 |----|-----------|-----|
