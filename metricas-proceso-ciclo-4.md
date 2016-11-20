@@ -2,7 +2,7 @@
 
 ## Análisis de valor ganado
 
-![Valor Ganado Ciclo 3](https://drive.google.com/uc?export=view&id=0B2ryeBabRUz-Mm50ZEVEOHJJZG8)
+![Valor Ganado Ciclo 4](https://drive.google.com/uc?export=view&id=0B2ryeBabRUz-Mm50ZEVEOHJJZG8)
 
 |Ciclo| valor planeado acumulado| valor ganado acumulado
 |----|-----------|-----|
@@ -13,20 +13,31 @@
 
 ## Productividad del equipo
 
-### Velocidad con las que se completan los objetivos
+### Velocidad del equipo
 
-|Ciclo| Requerimientos contemplados| Requerimientos implementados
+La productividad del equipo se midió usando la siguiente formula:
+
+Velocidad = total de puntos funcionales/total de horas de implementación de puntos funcionales
+
+|Ciclo| Horas desarrollo | Puntos funcionales|
 |----|-----------|-----|
-|1|5|5|
-|2|5|4|
-|3|13|11|
-|Total|23|20|
-|Velocidad x ciclo||6 requerimientos/ciclo|
+|1|12|12|
+|2|16|12|
+|3|24,5|9|
+|4|x|36|
 
-### Tiempo de entrega de un requisito tras su petición (Lead Time)
+Así, la velocidad considerada para la realización de los requerimientos para el ciclo 4 se consideró la medición hasta el ciclo 3, resultando:
 
-El tiempo de entrega es el tiempo de duración de cada ciclo, el cual es de 3 semanas aproximadamente.
+Velocidad = 0,6285
 
-### Urgencias y prioridad/valor de los requisitos entregados
+### Capacidad resultante por ciclo
 
-Para medir la prioridad de un requerimiento, se evalúa con el cliente una lista de actividades en un orden secuencial, en donde se detallan las tareas se pueden realizar para el ciclo.
+La capacidad de puntos funcionales a realizar para el ciclo 4, resultó de la siguiente formula:
+
+Capacidad = Horas disponibles para el ciclo * Velocidad
+
+|Velocidad| Horas semanales por recurso | Número de semanas para desarrollo en ciclo 4| Recursos disponibles | Horas disponibles para desarrollo en el ciclo 4|
+|----|-----------|-----|-----|-----|
+|0,6285|8|2|5|80|
+
+Capacidad = 50,28
