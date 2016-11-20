@@ -19,15 +19,15 @@ Velocidad = total de puntos funcionales/total de horas invertidas para la implem
 |3|24,5|9|
 |4|x|36|
 
-Así, la velocidad considerada para la realización de los requerimientos para el ciclo 4 se consideró la medición hasta el ciclo 3, resultando:
+Así, la velocidad hasta el ciclo 3 fue la considerada para la realización de los requerimientos del ciclo 4, resultando:
 
 **Velocidad = 0,6285 pf/hora**
 
-### Capacidad resultante por ciclo
+### Capacidad de puntos funcionales por ciclo
 
 La capacidad de puntos funcionales a realizar para el ciclo 4, resultó de la siguiente formula:
 
-Capacidad de puntos funcionales por ciclo = Horas disponibles para el ciclo * Velocidad
+Capacidad de puntos funcionales por ciclo = Horas disponibles para desarrollo en el ciclo * Velocidad
 
 |Velocidad| Horas semanales por recurso | Número de semanas para desarrollo en ciclo 4| Recursos disponibles | Horas disponibles para desarrollo en el ciclo 4|
 |----|-----------|-----|-----|-----|
