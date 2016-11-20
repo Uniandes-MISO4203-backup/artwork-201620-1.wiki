@@ -55,6 +55,8 @@
 ### Estrategia del proyecto
    * [Riesgos](Riesgos Ciclo 4)
 
-### Retrospectiva
-   * [Conclusiones retrospectiva](Conclusiones ciclo 4)
-   * [Análisis estrella de mar](Análisis estrella de mar ciclo 4)
+### Conclusión
+   * [Métricas de producto](metricas producto ciclo 4)
+   * [Métricas de proceso](metricas proceso ciclo 4)
+   * [Reflexión estrella de mar](Análisis estrella de mar ciclo 4)
+   * [Lecciones aprendidas y aspectos de mejora generales del equipo, de los individuos y del curso](lecciones ciclo 4)
