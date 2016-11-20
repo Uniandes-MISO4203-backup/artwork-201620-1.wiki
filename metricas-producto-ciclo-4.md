@@ -19,7 +19,7 @@
 
 ## Costos de calidad
 
-|Costo de conformidad|Costo de no conformidad |
+|Costo de conformidad||Costo de no conformidad ||
 |----|-----------|--------|---------------|
 |Costo de detección|Costo de prevención|Costo de falla interna|Costo de falla externa|
 |7,67 horas|6,5 horas|2,5 horas|0 horas|
