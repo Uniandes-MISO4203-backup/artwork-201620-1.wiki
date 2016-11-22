@@ -2,9 +2,9 @@
 
 ## Lineas de código producidas
 
-|| Front|Servicios  | Back | Pruebas |
-|----|-----------|--------|---------------|-------------|-------------|-------|
-|# de Lineas|1|2|3|4|
+|| Front|Servicios  | Back |
+|----|-----------|--------|---------------|-------------|-------------|
+|# de Lineas|8591|1276|1823|
 
 ## Porcentaje de requerimientos completos implementados
 
