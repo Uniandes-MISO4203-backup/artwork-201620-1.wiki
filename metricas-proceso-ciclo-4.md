@@ -2,7 +2,7 @@
 
 ## Análisis de valor ganado
 
-![Valor Ganado Ciclo 4](https://drive.google.com/uc?export=view&id=0B2ryeBabRUz-Mm50ZEVEOHJJZG8)
+![Valor Ganado Ciclo 4](https://drive.google.com/uc?export=view&id=0B8Lw58x5VodXS2N1YUhfYkZJdjA)
 
 ## Productividad del equipo
 
