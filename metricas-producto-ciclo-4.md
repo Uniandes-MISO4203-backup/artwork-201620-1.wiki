@@ -19,6 +19,8 @@
 
 ![pruebas](https://drive.google.com/uc?export=view&id=0B8Lw58x5VodXVjhvRUpCdVpfeEU)
 
+## Costo de calidad
+
 |Costo de conformidad||Costo de no conformidad ||
 |----|-----------|--------|---------------|
 |Costo de detección|Costo de prevención|Costo de falla interna|Costo de falla externa|
