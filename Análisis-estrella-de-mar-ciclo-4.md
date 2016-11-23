@@ -101,3 +101,25 @@
 
 **Less of**
 * 
+
+### Luis Carlos
+
+**Keep doing**
+* Participación del trabajo administrativo del grupo.
+* Asistencia a reuniones y clases.
+
+**More of**
+* Aprendizaje de arquitectura.
+* Aprendizaje de lenguajes de programación.
+
+**Start doing**
+* Entregas de compromisos en tiempos pactados.
+
+
+**Stop doing**
+* Comprometerme con cosas que no sé hacer.
+* Subestimar esfuerzos en las tareas.
+* 
+
+**Less of**
+* 
