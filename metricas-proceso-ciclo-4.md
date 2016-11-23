@@ -3,10 +3,11 @@
 ## Análisis de valor ganado
 
 ![Valor Ganado Ciclo 4](https://drive.google.com/uc?export=view&id=0B8Lw58x5VodXbFdJUWctOWRwRTg)
-
+![Valor acumulado ciclo 4](https://drive.google.com/uc?export=view&id=0B2ryeBabRUz-Y0p3SGZUNGpnLVU)
 ![Valor Ganado Ciclo 4-2](https://drive.google.com/uc?export=view&id=0B8Lw58x5VodXYTZJZ2h5T3R3aGs)
 
-Se evidencia una sobreestimación de tiempos de desarrollo con respecto a la implementación.
+* Se evidencia una sobreestimación de tiempos de desarrollo con respecto a la implementación.
+* El valor acumulado no se logra debido a la no implementación de algunos requerimientos.
 
 ## Productividad del equipo
 
