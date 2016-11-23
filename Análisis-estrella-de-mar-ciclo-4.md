@@ -1,3 +1,5 @@
+## GRUPAL
+
 **Keep doing**
 * Reuniones frecuentes.
 * Registro de horas por tarea.
@@ -27,3 +29,75 @@
 **Less of**
 * No participar en los desarrollos y actividades por uno de los integrantes del equipo.
 * Descuidar la calidad en los desarrollos realizados.
+
+## INDIVIDUAL
+
+# Elkin Muñoz
+
+**Keep doing**
+* Revisión semanal de las actividades en teamwork.
+* Desarrollar las actividades en el tiempo estipulado.
+
+**More of**
+* Manejar el sonarqube para evaluar la salud del proyecto en terminos de calidad.
+* Definición de milestones (hitos) semanalmente.
+
+**Start doing**
+* Aceptar las decisiones tomadas en el equipo así no esten acordes a lo que opine.
+
+**Stop doing**
+* Señalización de compañeros que no aportan al desarrollo del equipo tanto en implementación como en participación.
+
+**Less of**
+* Descuidar las herramientas cuando se hace un commit del trabajo realizado.
+
+# Sebastian Florez
+
+**Keep doing**
+* 
+
+**More of**
+* 
+
+**Start doing**
+* 
+
+**Stop doing**
+* 
+
+**Less of**
+* 
+
+# Alejandro Quintero
+
+**Keep doing**
+* 
+
+**More of**
+* 
+
+**Start doing**
+* 
+
+**Stop doing**
+* 
+
+**Less of**
+* 
+
+# Juan Manuel
+
+**Keep doing**
+* 
+
+**More of**
+* 
+
+**Start doing**
+* 
+
+**Stop doing**
+* 
+
+**Less of**
+* 
