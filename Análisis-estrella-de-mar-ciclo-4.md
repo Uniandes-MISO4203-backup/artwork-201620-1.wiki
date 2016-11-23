@@ -54,19 +54,21 @@
 ### Sebastian Florez
 
 **Keep doing**
-* 
+* Entrega puntual de desarrollos
+* Puntualidad en reuniones
+* Participación en reuniones
 
 **More of**
-* 
+* Registro correcto de tiempos
 
 **Start doing**
-* 
+* Participación en actividades de estimación y consolidación de resultados
 
 **Stop doing**
-* 
+* Trabajo durante la semana y no únicamente en los fines de semana
 
 **Less of**
-* 
+* Descuidar pruebas unitarias o de funcionalidad.
 
 ### Alejandro Quintero
 
