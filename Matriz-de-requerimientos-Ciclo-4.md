@@ -3,7 +3,7 @@
 |R028a|Crear premios desde administrador [Detalle](R028a Crear premios)|Implementado| Alejandro Quintero  |  Elkin Muñoz           | 15/11/2016 |
 |R028b|Marcar una obra como ganadora de una premio desde administrador [Detalle](R028c marcar obra como ganadora)|Implementado|   Alejandro Quintero            |   Elkin Muñoz          |    15/11/2016         |   
 |R028c|Mostrar obras premiadas en artwork [Detalle](R028e Mostrar obras destacadas)|Implementado| Alejandro Quintero              |   Elkin Muñoz          |   15/11/2016          | 
-|R028d|Editar Premio  [Detalle](R028d Editar Premio)|Sin implementar| Luis Carlos Díaz|             |             | 
+|R028d|Editar Premio  [Detalle](R028d Editar Premio)|Sin implementar| Luis Carlos |             |             | 
 |R029a| Cuando el usuario visita su perfil ve información de su dirección para envio [Detalle](R029a ver dirección de domicilio) |Sin implementar       |   Luis Carlos            |             |             |
 |R029b| Cuando el usuario visita su perfil ve información de su dirección de facturación[Detalle](R029b ver dirección de facturación) |Sin implementar       |   Luis Carlos            |             |             |
 |R029c| Cuando el usuario visita su perfil ve información de su documento de identidad[Detalle](R029c ver UserID) |Sin implementar       |   Luis Carlos            |             |             |
