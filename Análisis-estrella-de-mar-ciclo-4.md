@@ -32,7 +32,7 @@
 
 ## INDIVIDUAL
 
-# Elkin Muñoz
+### Elkin Muñoz
 
 **Keep doing**
 * Revisión semanal de las actividades en teamwork.
@@ -51,7 +51,7 @@
 **Less of**
 * Descuidar las herramientas cuando se hace un commit del trabajo realizado.
 
-# Sebastian Florez
+### Sebastian Florez
 
 **Keep doing**
 * 
@@ -68,7 +68,7 @@
 **Less of**
 * 
 
-# Alejandro Quintero
+### Alejandro Quintero
 
 **Keep doing**
 * 
@@ -85,7 +85,7 @@
 **Less of**
 * 
 
-# Juan Manuel
+### Juan Manuel
 
 **Keep doing**
 * 
