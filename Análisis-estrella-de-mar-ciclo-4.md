@@ -88,19 +88,22 @@
 ### Juan Manuel
 
 **Keep doing**
-* 
+* Ser participativo en las reuniones
+* Entregar los requerimientos funcionando
+* Apoyar a los compañeros cuando tienen problemas o solicitan mi ayuda
 
 **More of**
-* 
+* Ser activo en el chat
+* Registrar actividades apenas termino de hacerlas
 
 **Start doing**
-* 
+* Apoyar proceso administrativo
 
 **Stop doing**
-* 
+* Entregar requerimientos a ultimo momento
 
 **Less of**
-* 
+* No investigar las mejores practicas para realizar las cosas
 
 ### Luis Carlos
 
