@@ -1,6 +1,6 @@
 * Mejorar la calidad del proyecto 
     * Disminuir de la deuda técnica a partir de la eliminación de todos los issues bloqueantes, major y críticos.    
-    * Mejorar el cubrimiento de pruebas, a partir del cumplimiento de un mínimo un 80% en las pruebas de persistencia, lógica y servicios.
+    * Mejorar el cubrimiento de pruebas, a partir del cumplimiento de un mínimo un 80% en las pruebas de persistencia, lógica y entidades.
   
 * Mejorar la gestión del equipo
     * La diferencia entre lo planeado y lo ejecutado es menor al 15% 
@@ -8,5 +8,5 @@
     * Desarrollar al menos el 90% de los requerimientos solicitados por el cliente.
 
 * Mejorar satisfacción del cliente  
-    * Hacer una validación semanal con el cliente del estado del proyecto.
+    * Hacer una validación semanal del estado del proyecto.
   
