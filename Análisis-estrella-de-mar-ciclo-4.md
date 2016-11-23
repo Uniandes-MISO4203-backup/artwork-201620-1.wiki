@@ -126,11 +126,9 @@
 **Start doing**
 * Entregas de compromisos en tiempos pactados.
 
-
 **Stop doing**
 * Comprometerme con cosas que no sé hacer.
 * Subestimar esfuerzos en las tareas.
-* 
 
 **Less of**
-* 
+* Inasistencia a reuniones y clases.
