@@ -71,19 +71,27 @@
 ### Alejandro Quintero
 
 **Keep doing**
-* 
+* Capacitation en nuevas tecnologias
+* Evaluacion de pares con lista de chequeo
+* asistencia a reuniones
+* chequeo de tiempo en teamwork 
 
 **More of**
-* 
+* Estimacion de requerimientos
+* Participacion en reuniones
+* Colaboracion con resolucion de fallas en requerimientos del grupo
+* Manejo eficiente de Branches en git  para evitar conflictos
+* seguir lineamientos de herramientas como sonar para mejorar la calidad
 
 **Start doing**
-* 
+* implementation de pruebas para cada uno de mis desarrollos
 
 **Stop doing**
-* 
+* Dejar la calidad para lo ultimo sin tener una estimation del tiempo requerido
+* Asumir que mis desarrollos no afectan los demas, sin validar primero
 
 **Less of**
-* 
+* dedicar mucho tiempo a los detalles visuales descuidando funcionalidad
 
 ### Juan Manuel
 
